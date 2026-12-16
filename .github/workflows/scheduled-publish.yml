@@ -1,0 +1,24 @@
+name: Alter Scheduled Publish Worker
+
+on:
+  schedule:
+    # Calls the authenticated scheduled-publish endpoint every 15 minutes
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish-due:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger scheduled publishing endpoint
+        env:
+          API_BASE_URL: ${{ secrets.ALTER_API_BASE_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer ${CRON_SECRET}" \
+            -H "Content-Type: application/json" \
+            "${API_BASE_URL%/}/api/internal/v1/publish-scheduled"

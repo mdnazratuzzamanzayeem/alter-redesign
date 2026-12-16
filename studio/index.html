@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var nativeFetch = window.fetch;
+          var overriddenFetch = null;
+          var origDefine = Object.defineProperty;
+          Object.defineProperty = function (obj, prop, desc) {
+            if (obj === window && prop === 'fetch' && desc) {
+              var getFn = desc.get;
+              var setFn = desc.set;
+              return origDefine.call(Object, obj, prop, {
+                configurable: true,
+                enumerable: true,
+                get: function () {
+                  return overriddenFetch || (getFn ? getFn() : nativeFetch);
+                },
+                set: function (v) {
+                  overriddenFetch = v;
+                  if (setFn) {
+                    try { setFn(v); } catch (_) {}
+                  }
+                },
+              });
+            }
+            return origDefine.apply(Object, arguments);
+          };
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="googlebot" content="noindex, nofollow, noarchive" />
+    <title>Alter Studio — Editorial Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="studio-root"></div>
+    <script type="module" src="/src-studio/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+# =============================================================================
+# Alter Central Express API — Render Free-Tier Blueprint (Separate from App Code)
+# Note: Free services spin down after 15m idle. Upgrade only when traffic warrants.
+# =============================================================================
+services:
+  - type: web
+    name: alter-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build:server
+    startCommand: node dist-server/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: PUBLIC_ORIGIN
+        sync: false
+      - key: STUDIO_ORIGIN
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_DB_HOST
+        sync: false
+      - key: SUPABASE_DB_PORT
+        value: 6543
+      - key: SUPABASE_DB_USER
+        sync: false
+      - key: SUPABASE_DB_PASSWORD
+        sync: false
+      - key: SUPABASE_DB_NAME
+        value: postgres
+      - key: SUPABASE_DB_SSL
+        value: "true"
+      - key: SUPABASE_DB_DISABLE_PREPARED
+        value: "true"
+      - key: PREVIEW_JWT_SECRET
+        sync: false
+      - key: CRON_SECRET
+        sync: false

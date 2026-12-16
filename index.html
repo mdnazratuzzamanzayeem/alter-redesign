@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Ensure window.fetch remains writable for browser extensions and iframe wrappers -->
+    <script>
+      (function () {
+        try {
+          var nativeFetch = window.fetch;
+          var overriddenFetch = null;
+          var origDefine = Object.defineProperty;
+          Object.defineProperty = function (obj, prop, desc) {
+            if (obj === window && prop === 'fetch' && desc) {
+              var getFn = desc.get;
+              var setFn = desc.set;
+              return origDefine.call(Object, obj, prop, {
+                configurable: true,
+                enumerable: true,
+                get: function () {
+                  return overriddenFetch || (getFn ? getFn() : nativeFetch);
+                },
+                set: function (v) {
+                  overriddenFetch = v;
+                  if (setFn) {
+                    try { setFn(v); } catch (_) {}
+                  }
+                },
+              });
+            }
+            return origDefine.apply(Object, arguments);
+          };
+        } catch (_) {}
+      })();
+    </script>
+    <title>Alter — Independent Dispatches &amp; Essays</title>
+    <meta name="description" content="Alter: Dispatches and essays on education, society, policy, and culture in Bangladesh and South Asia. A sanctuary for focused editorial reading." />
+    <meta property="og:title" content="Alter — Independent Dispatches &amp; Essays" />
+    <meta property="og:description" content="Alter: Dispatches and essays on education, society, policy, and culture in Bangladesh and South Asia. A sanctuary for focused editorial reading." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Alter — Independent Dispatches &amp; Essays" />
+    <meta name="twitter:description" content="Alter: Dispatches and essays on education, society, policy, and culture in Bangladesh and South Asia." />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F1EC" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101112" />
+
+    <!-- Favicons & App Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- B3 Design System Typography: Space Grotesk, Barlow Condensed, Inter, JetBrains Mono, Noto Sans Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before first paint to prevent flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('alter-theme');
+          var theme = saved === 'dark' || saved === 'light'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

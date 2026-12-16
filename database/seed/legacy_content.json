@@ -1,0 +1,1600 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-15T18:20:04.863Z",
+  "settings": {
+    "siteName": "Alter",
+    "tagline": "Independent dispatches and essays on education, society, policy, and culture.",
+    "subTagline": "A sanctuary for focused reading in Bangladesh and South Asia.",
+    "copyrightLine": "© Alter. An Editorial of Naz."
+  },
+  "defaultAuthor": {
+    "slug": "alter-editorial-desk",
+    "name": "Alter Editorial Desk",
+    "roleTitle": "Editorial Desk",
+    "bio": "Independent investigative reporting and essays from Bangladesh and South Asia.",
+    "isDefault": true
+  },
+  "categories": [
+    {
+      "slug": "society",
+      "label": "Society & Rights",
+      "shortLabel": "Society",
+      "description": "Structural investigations into gender safety, public space, health, and cultural silence.",
+      "accentTone": "rust",
+      "sortOrder": 1
+    },
+    {
+      "slug": "policy",
+      "label": "Policy & Tech",
+      "shortLabel": "Policy & Tech",
+      "description": "Hardware procurement, public accountability, digital governance, and e-waste audits.",
+      "accentTone": "verdigris",
+      "sortOrder": 2
+    },
+    {
+      "slug": "education",
+      "label": "Education & Reform",
+      "shortLabel": "Education",
+      "description": "Examination systems, classroom inequities, funding realities, and structural reform.",
+      "accentTone": "indigo",
+      "sortOrder": 3
+    }
+  ],
+  "media": [
+    {
+      "storageKey": "legacy/walkway-mono.webp",
+      "localPath": "src/assets/images/walkway-mono.webp",
+      "mimeType": "image/webp",
+      "altText": "Monochrome architectural colonnade with repeating concrete arches and a solitary distant silhouette walking in morning shadow",
+      "caption": "Editorial visual plate · Architectural study on public space and mobility",
+      "credit": "Alter Editorial Studio",
+      "bgHex": null,
+      "treatment": "mono",
+      "focalPoint": "center 35%",
+      "sizeBytes": 83108,
+      "sha256": "7d3ceff98555e6ab177b25413eca14ea4d99b47642146ed98b163313f45fb05e"
+    },
+    {
+      "storageKey": "legacy/period-crescent.webp",
+      "localPath": "src/assets/images/period-crescent.webp",
+      "mimeType": "image/webp",
+      "altText": "Monochrome botanical crescent illustration with blooming flowers and leaves on soft warm bone ground",
+      "caption": "Editorial artwork · Botanical crescent study",
+      "credit": "Alter Editorial Studio",
+      "bgHex": "#E1E1DD",
+      "treatment": "none",
+      "focalPoint": "center center",
+      "sizeBytes": 12880,
+      "sha256": "587e0e1a6fcd60029a53f5fa660c3254e4ec43a38327a3deb0d43fba6f9c940e"
+    },
+    {
+      "storageKey": "legacy/tabs-exploded.webp",
+      "localPath": "src/assets/images/tabs-exploded.webp",
+      "mimeType": "image/webp",
+      "altText": "Exploded isometric illustration of tablet hardware layers and circuit board on soft sage-bone ground",
+      "caption": "Editorial artwork · Exploded hardware layer study",
+      "credit": "Alter Editorial Studio",
+      "bgHex": "#D7E0DD",
+      "treatment": "none",
+      "focalPoint": "center center",
+      "sizeBytes": 24846,
+      "sha256": "3e1616af6a4f09ad912e2b2a03236a8fcfb9fc5c3d184ab84665385a961a1056"
+    },
+    {
+      "storageKey": "legacy/exam-hall.webp",
+      "localPath": "src/assets/images/exam-hall.webp",
+      "mimeType": "image/webp",
+      "altText": "Empty quiet South Asian college examination hall with symmetrical wooden desks and dramatic morning light through gridded windows",
+      "caption": "Editorial visual plate · Empty examination hall study",
+      "credit": "Alter Editorial Studio",
+      "bgHex": null,
+      "treatment": "indigo-duotone",
+      "focalPoint": "center center",
+      "sizeBytes": 63726,
+      "sha256": "5422727d73ecbbb47aed414bfda92b3b1d4e036d40d8db9e90245cdbc20a1dae"
+    },
+    {
+      "storageKey": "legacy/exam-papers.webp",
+      "localPath": "src/assets/images/exam-papers.webp",
+      "mimeType": "image/webp",
+      "altText": "Open lined examination booklets and a ballpoint pen on a worn wooden desk in soft directional light",
+      "caption": "Editorial visual plate · Examination assessment study",
+      "credit": "Alter Editorial Studio",
+      "bgHex": null,
+      "treatment": "mono",
+      "focalPoint": "center center",
+      "sizeBytes": 40564,
+      "sha256": "2136185ac00031caf5abea1984497e16ef0fbb7b548aeef9dc66984a283ac4fe"
+    }
+  ],
+  "content": [
+    {
+      "legacyId": "post-movement",
+      "slug": "the-country-half-its-people-cannot-freely-move-through",
+      "dispatchNumber": "04",
+      "contentKind": "essay",
+      "categorySlug": "society",
+      "tagLabel": "Society & Human Rights",
+      "visualMode": "monochrome",
+      "title": "The Country Half Its People Cannot Freely Move Through: Patriarchy, Harassment, and the Family Travel Trap",
+      "shortTitle": "The Country Half Its People Cannot Freely Move Through",
+      "coverLines": [
+        "THE COUNTRY HALF ITS PEOPLE",
+        "CANNOT FREELY MOVE THROUGH"
+      ],
+      "coverAccentLine": null,
+      "subtitle": "Patriarchy, Sexual Violence, and the Retreat from Public Space in Bangladesh",
+      "excerpt": "In the streets, villages, and even homes of Bangladesh in 2026, women and children live in perpetual fear. No neighbourhood feels safe. This is not a sporadic crisis; it is a national emergency exposing the hollow promises of governance.",
+      "publishedAt": "2026-10-05T00:00:00.000Z",
+      "asOfNote": null,
+      "readTimeMinutes": 12,
+      "featured": true,
+      "sensitivityNote": "Editorial note: This investigation cites documented statistics and incidents involving sexual violence and assault.",
+      "heroMediaKey": "legacy/walkway-mono.webp",
+      "illustrationMediaKey": null,
+      "insetMediaKey": null,
+      "insetMeta": null,
+      "stats": [
+        {
+          "value": "7,068",
+          "label": "Rape cases filed (2025)",
+          "detail": "Police HQ data · up from 5,570 in 2024 (+27%)",
+          "barPct": 86,
+          "tone": "rust"
+        },
+        {
+          "value": "84%",
+          "label": "Women harassed",
+          "detail": "Across public spaces & workplaces",
+          "barPct": 84,
+          "tone": "ink"
+        },
+        {
+          "value": "~3%",
+          "label": "Conviction rate",
+          "detail": "While ~70% end in acquittal",
+          "barPct": 6,
+          "tone": "rust"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bangladesh Police Headquarters",
+          "note": "Filed rape case statistics (2024–2025)"
+        },
+        {
+          "label": "Supreme Court of Bangladesh & BRAC Study",
+          "note": "Conviction and acquittal rates (~3% vs ~70%)"
+        },
+        {
+          "label": "Ain o Salish Kendra (ASK)",
+          "note": "Human-rights media documentation (2025–2026)"
+        },
+        {
+          "label": "ActionAid Bangladesh & BRAC (2024)",
+          "note": "Public transport & workplace harassment surveys"
+        },
+        {
+          "label": "UNFPA Gender Inequality Index & UNDP",
+          "note": "Structural rank (131/162) and impunity analysis"
+        },
+        {
+          "label": "French, Italian & U.S. State Dept. Travel Advisories",
+          "note": "Solo-traveller and crime-indicator warnings"
+        }
+      ],
+      "searchKeywords": "women safety patriarchy rape harassment transport travel tourism bangladesh mobility ask brac undp unfpa dhaka tangail coxs bazar",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "id": "blk-1",
+          "level": 2,
+          "text": "Introduction: A National Emergency in the Making",
+          "anchor": "sec-1"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-2",
+          "text": "In the streets, villages, and even homes of Bangladesh in 2026, women and children live in perpetual fear. No neighbourhood feels safe. No hour of the day guarantees security. Almost daily, reports emerge of rape, gang rape, sexual assault, and murders following these violations. This is not a sporadic crisis; it is a national emergency that exposes the hollow promises of governance. The data are unambiguous and the trajectory is alarming: Bangladesh recorded 7,068 rape cases filed in 2025, up from 5,570 in 2024—a more than 27% increase—while nearly 70% of victims were girls under the age of eighteen. Sexual harassment, meanwhile, remains so widespread that 84% of women in general and 76% of female students report experiencing it in workplaces, public spaces, and higher educational institutions."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-3",
+          "text": "These are not isolated statistics. They are the measurable symptoms of a deeply entrenched patriarchal order that subordinates women, normalises male violence, and systematically denies justice to survivors. The consequence is a cascading withdrawal of women—and the families who depend on them—from public life, public transport, tourism, and independent travel. This analysis examines how patriarchy, rape, harassment, and molestation converge in Bangladesh to create an environment in which solo female travellers are effectively deterred and families increasingly restrict their own mobility, compounding a broader crisis of safety and dignity."
+        },
+        {
+          "type": "heading",
+          "id": "blk-4",
+          "level": 2,
+          "text": "The Patriarchal Foundation: Structural Inequality and the Culture of Impunity",
+          "anchor": "sec-2"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-5",
+          "text": "Patriarchy in Bangladesh is not merely a set of attitudes; it is a structural system that creates and perpetuates unequal power dynamics, limiting women's access to education and employment, political participation, property ownership, and decision-making, while exposing them to discrimination and violence. The United Nations Population Fund ranks Bangladesh 131 out of 162 countries on its Gender Inequality Index, highlighting persistent gaps in health, empowerment, and labour market participation. This is a society in which women's subordinate roles are not incidental but foundational."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-6",
+          "text": "Rights activists in Bangladesh consistently identify this patriarchal mindset as the root cause of continued violence. Kamrun Nahar, a member of the Women's Affairs Commission, has stated plainly that \"the mindset of not treating women as equal human beings was one of the root causes behind the continued violence against women and girls,\" adding that \"the prevailing culture of impunity, social attitude towards girls and women, and victim-blaming are main reasons for the menace\". The pervasive patriarchy of Bangladeshi society is such that sexual abusers can enjoy political immunity, nurtured by a system that keeps women and girls trapped in a continuum of sexual and gender-based violence."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-7",
+          "text": "The culture of impunity is not an accident; it is a product of a legal and political order that overwhelmingly prioritises the reputations and futures of perpetrators over the safety and dignity of victims. Victim-blaming is endemic. A UNDP analysis notes that patriarchal society \"by itself creates a culture of impunity where perpetrators may be considered to be driven to commit acts of violence, especially sexual violence due to the behaviour, attire or conduct of the victims\". This logic—which locates culpability in the victim rather than the perpetrator—is the ideological scaffolding that permits sexual violence to continue largely unchecked."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-8",
+          "text": "The justice system compounds this impunity through abysmal conviction rates. Police statistics show that only 2.61% of women-related cases and 0.52% of child-related cases resulted in convictions in early 2025, compared with an overall criminal conviction rate of approximately 28%. A joint study by the Supreme Court of Bangladesh and BRAC found that only 3% of cases involving violence against women and children ended in conviction, while 70% resulted in acquittal. Of the 7,068 rape cases recorded in 2025, only around 3% ended with punishment, while nearly 70% resulted in acquittal. Over 150,000 cases involving women and children remain pending nationwide, with each specialised tribunal handling more than 1,500 cases, overwhelming judges and staff and rendering the statutory 180-day deadline for trial completion a dead letter. Survivors are trapped in a legal limbo that can drag on for five years or more, during which witnesses become unavailable, evidence deteriorates, and victims face pressure to withdraw complaints."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-9",
+          "text": "This institutional failure is compounded by the fact that certain offences, such as rape and sexual abuse, are associated with shame and social stigma for the victim, which makes many survivors refrain from reporting such crimes. Even the medical-legal process can retraumatise survivors: the practice of two-finger tests, for example, is deeply embedded in patriarchal values where female sexual morality is prioritised in assessing the legitimacy of a rape claim. The result is a near-total breakdown in accountability. As one analysis concludes, \"the law promises speed, but the system struggles to deliver\"."
+        },
+        {
+          "type": "heading",
+          "id": "blk-10",
+          "level": 2,
+          "text": "The Rape Epidemic: Numbers Behind the Crisis",
+          "anchor": "sec-3"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-11",
+          "text": "The scale of sexual violence in Bangladesh has escalated dramatically in recent years, and the data reveal not only a surge in incidents but a disturbing shift in who is targeted."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-12",
+          "text": "In 2025, the country saw 786 documented cases of rape and gang rape, a staggering 52.3% increase from the previous year. Of these, 543 were girls under 18, reflecting a nearly 48% rise in child victims, while gang rapes alone accounted for 179 incidents. Police headquarters data corroborates the alarm: 7,068 rape cases filed in 2025, up from 5,570 in 2024. The trend has accelerated into 2026. Ain o Salish Kendra (ASK) reported 35 rape cases in January 2026 alone—25 single rapes and 10 gang rapes—with 13 victims aged 12 or younger. At least 23 minor girls and nine women were raped in February 2026, while 17 minor girls and 14 women were raped in January. Between January 2025 and February 2026, a total of 815 rape cases were reported, of which 366 involved minors aged 18 or less. In the first seven months of 2026 alone, 485 child rape cases were registered—a nearly 49% increase compared to the same period in 2025 and a nearly 98% increase compared to 2024."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-13",
+          "text": "These figures represent only reported cases. Activists consistently note massive underreporting due to stigma, fear of reprisal, weak policing, and societal pressure, meaning the true numbers likely run far higher. Even as government officials claim a decrease in rape incidents in parliamentary statements, the documentation from human rights organisations and media monitoring paints a starkly different picture of a crisis spiralling beyond control."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-14",
+          "text": "The targeting of children is perhaps the most harrowing dimension of this epidemic. In 2025, nearly 70% of all rape victims were girls under the age of eighteen. ASK recorded cases in which 48 children under the age of six had been raped in January–June 2025, compared to 14 cases in the same period in 2024; 86 cases of victims aged 7–12, compared to 40; and 94 cases of victims aged 13–18, compared to 50. The brutality extends beyond the act itself: in Narsingdi, a 15-year-old girl was abducted in front of her father and murdered on February 25, 2026, two weeks after she had been raped. When her family attempted to go to the police station after the rape, the perpetrators intercepted them and forced them to return home. A union parishad member settled the matter through social arbitration. Because the girl was still being stalked, her father decided to move her to safety—and on the way, they were intercepted, the girl abducted and killed. In a separate incident, a seven-year-old girl was found with her throat slit at Sitakunda Eco Park, having been subjected to attempted rape."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-15",
+          "text": "These cases illustrate not only the depravity of the violence but the systemic failure to protect victims and hold perpetrators accountable. In case after case, the pattern repeats: assault, followed by pressure to settle informally, followed by further violence, and ultimately by the loss of life."
+        },
+        {
+          "type": "heading",
+          "id": "blk-16",
+          "level": 2,
+          "text": "Harassment and Molestation: The Everyday Terror of Public Space",
+          "anchor": "sec-4"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-17",
+          "text": "While rape represents the most extreme manifestation of patriarchal violence, it is the pervasive, quotidian nature of sexual harassment that most directly shapes women's daily lives and restricts their mobility. Sexual harassment remains widespread in Bangladesh, with 84% of women in general and 76% of female students reporting experiences in workplaces, public spaces, and educational institutions. In public transport specifically, the figures are similarly damning: a 2024 BRAC study found that nearly 79% of female commuters have experienced sexual harassment on public transport, with 60% feeling traumatised and approximately one in every six female commuters facing sexual harassment daily. A 2022 survey found that 87% of women surveyed had experienced harassment at least once, while 36% said they regularly faced sexual harassment on public transport. According to ActionAid Bangladesh, 84% of women have experienced sexual harassment on public transport at some point in their lives."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-18",
+          "text": "A cross-sectional study of 504 women conducted in March–April 2025 provides granular insight into the mechanics of this harassment and its consequences for mobility. According to the study, 34% of respondents faced verbal harassment during travel, 8% faced physical harassment, and 21% faced both types of harassment. Only 16% felt safe all the time, while more than half did not go to certain places for fear of harassment. Critically, 60% were prevented from going out alone, and 17% from engaging in community activities. Only 30% of victims reported to legal authorities. The study revealed that \"a significant proportion of women experience harassment—both verbal and physical—during travel, with buses, rickshaws, and walking\" being the primary contexts in which it occurs."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-19",
+          "text": "The situation is particularly acute on public transport, where crowded conditions provide cover for predatory behaviour. Women passengers report that \"incidents of inappropriate touching, deliberate physical contact and sexual harassment regularly occur taking advantage of overcrowded buses\". The lack of space and constant pushing makes women more vulnerable to unwanted touching and other forms of harassment. Even women-only bus services, introduced as a partial remedy, cannot solve the wider problem: one analysis notes that Dhaka's new pink bus service \"offers women a safer and more comfortable way to travel, but it cannot solve the wider problem of harassment and insecurity\". Moreover, the pink buses themselves face operational challenges, including long wait times, sparse schedules, and \"deeply entrenched hostility from a male-dominated transport ecosystem\"."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-20",
+          "text": "Long-distance travel carries particularly severe risks. Highway robberies in which criminal gangs board buses, take control of them using knives and machetes, loot passengers, and sexually assault female passengers have become a recurring nightmare. In February 2025, several women were assaulted during such a robbery on the Dhaka–Tangail route. Despite protests demanding safety for women in public spaces and the deployment of additional police forces along northern routes, a strikingly similar incident occurred just three months later on the same route. The case statement for the May 2025 robbery described how robbers boarded the bus posing as passengers, took control of it, looted passengers, and sexually assaulted several female passengers, driving the bus for several hours before disembarking. Similar incidents occurred in 2023 and 2022 as well, yet trials have yet to begin due to procedural and legal loopholes, and lax enforcement clearly emboldens criminals."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-21",
+          "text": "The fear extends beyond physical spaces into the digital realm. A study on technology-facilitated sexual harassment among young-adult female students in Bangladesh found that nearly half of respondents (46.1%) reported experiencing such harassment, with the prevalence of suicidal thoughts, moderate to severe distress, stress, and anxiety ranging from 47.7% to 78.2%. Among women journalists, 60% reported verbal harassment compared with 9% of men, while online harassment was reported by 48% of women and 15% of men, and physical harassment by 24% of women and 7% of men."
+        },
+        {
+          "type": "heading",
+          "id": "blk-22",
+          "level": 2,
+          "text": "The Deterrence Effect: How Fear Restructures Mobility and Travel",
+          "anchor": "sec-5"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-23",
+          "text": "The cumulative effect of pervasive sexual violence and harassment is a profound restructuring of women's relationship to public space—and, by extension, of family travel decisions and the tourism sector as a whole."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-24",
+          "text": "International travel advisories explicitly warn women against travelling alone in Bangladesh. The French Ministry for Europe and Foreign Affairs advises that from arrival in Bangladesh, it is essential, particularly for women and especially those travelling alone, to take certain precautions, strongly advising women not to go out alone in the evening and to avoid finding themselves alone with a taxi driver, for example. Italian travel advisories similarly recommend particular caution for women travelling alone or in small groups, advising against using public transport or occasional means of transport, against accompanying strangers, and against isolated areas at any hour of the day or night. The U.S. Department of State assesses that travellers should reconsider travel to Bangladesh due to crime, terrorism, civil unrest, and kidnapping, with a Crime Indicator indicating widespread violent crime and/or organized crime and limited local law enforcement capacity to respond to serious crimes."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-25",
+          "text": "These official warnings reflect the lived reality of women in Bangladesh. The study on women's mobility and public harassment found that 60% of women were prevented from going out alone, and more than half did not go to certain places for fear. A woman in her 30s from Dhaka has likened the situation to \"unseen chains of fear,\" describing how the constant threat of harassment and assault constrains her movement and choices. The United Nations Development Programme has noted that the kind of obstacles women face in terms of mobility and due to people's behaviour is \"unimaginable,\" with women workers living in constant fear of losing their jobs or being silenced."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-26",
+          "text": "For solo female travellers, the situation is particularly fraught. A female tourist who set out to travel across Bangladesh on foot was harassed in Lalmonirhat, with police arresting a local man who allegedly harassed her and attempted to outrage her modesty. In another incident, a female tourist travelling on foot in Bangladesh was harassed by a 31-year-old local resident when she sought to use a toilet at a private residence. Even at points of departure, women travelling alone face institutional harassment: immigration officials have subjected unmarried women travelling abroad to intrusive questions about their personal lives, with three young women stopped from travelling to Nepal and sent back from the airport, prompting them to move the High Court."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-27",
+          "text": "The deterrence effect extends to families. In a particularly telling incident in Cox's Bazar, a woman visiting with her husband and eight-month-old child was raped. The district administration subsequently cancelled a separate zone for female and children tourists on Cox's Bazar sea beach—a zone that had been inaugurated only hours earlier. This episode encapsulates the contradictory impulses at work: the recognition that women and children need dedicated safe spaces, followed by the retraction of that recognition in the face of the very violence it was designed to address. For families contemplating travel within Bangladesh, the message is unambiguous: even a woman accompanied by her husband and infant is not safe."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-28",
+          "text": "The tourism sector has begun to recognise the economic consequences of this safety deficit. A government tourism portal notes that when foreign investors see that a woman can travel alone in a country, they will think the country is quite safe and suitable for investment—implying that the converse is also true. The 2025 revision of the National Tourism Policy moves toward regulating tour operators and online travel agencies, and there are proposals for female-staffed floors and verified-safe listings for women travellers, but these remain nascent responses to a deep structural problem."
+        },
+        {
+          "type": "heading",
+          "id": "blk-29",
+          "level": 2,
+          "text": "Conclusion: The Cost of Patriarchy",
+          "anchor": "sec-6"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-30",
+          "text": "The combination of patriarchy as a structural system, rape as its most violent expression, and harassment as its quotidian enforcement mechanism has produced in Bangladesh a society in which women's freedom of movement is fundamentally compromised. The consequences are not confined to individual women; they ripple outward to families, communities, and the national economy. A country that cannot ensure that a child is safe walking to school, that a woman can travel to work without being molested, or that a family can visit a beach without fear of sexual assault is a country that is failing at the most basic level of governance."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-31",
+          "text": "The data presented here—the 52.3% surge in documented rape cases, the 3% conviction rate, the 84% prevalence of sexual harassment, the 60% of women prevented from going out alone, the international travel advisories warning women against solo travel—are not discrete problems requiring discrete solutions. They are interconnected symptoms of a patriarchal order that assigns women subordinate status and then punishes them for venturing beyond it. Until that order is dismantled—through legal reform that prioritises survivor justice over perpetrator impunity, through the enforcement of existing laws, through the expansion and resourcing of specialised tribunals, through comprehensive sexuality education that challenges misogynistic norms, and through a sustained national campaign against sexual violence—the retreat of women and families from public space will continue."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-32",
+          "text": "The challenge is immense, but the path forward is clear. As Kamrun Nahar has argued, there is a need for \"a serious and effective national campaign against misogyny and violence against women to create awareness,\" with measures to protect women and children outlined in the government's work plan. The question is not whether Bangladesh can afford such a campaign, but whether it can afford not to. Every woman who retreats from public life, every family that cancels a trip, every tourist who chooses a different destination represents not only a loss of freedom but a loss of the social and economic vitality that depends on the full participation of half the population. Patriarchy, in this sense, is not only a curse for women; it is a curse for the nation as a whole."
+        }
+      ],
+      "bodyMarkdown": "## Introduction: A National Emergency in the Making\n\nIn the streets, villages, and even homes of Bangladesh in 2026, women and children live in perpetual fear. No neighbourhood feels safe. No hour of the day guarantees security. Almost daily, reports emerge of rape, gang rape, sexual assault, and murders following these violations. This is not a sporadic crisis; it is a national emergency that exposes the hollow promises of governance. The data are unambiguous and the trajectory is alarming: Bangladesh recorded 7,068 rape cases filed in 2025, up from 5,570 in 2024—a more than 27% increase—while nearly 70% of victims were girls under the age of eighteen. Sexual harassment, meanwhile, remains so widespread that 84% of women in general and 76% of female students report experiencing it in workplaces, public spaces, and higher educational institutions.\n\nThese are not isolated statistics. They are the measurable symptoms of a deeply entrenched patriarchal order that subordinates women, normalises male violence, and systematically denies justice to survivors. The consequence is a cascading withdrawal of women—and the families who depend on them—from public life, public transport, tourism, and independent travel. This analysis examines how patriarchy, rape, harassment, and molestation converge in Bangladesh to create an environment in which solo female travellers are effectively deterred and families increasingly restrict their own mobility, compounding a broader crisis of safety and dignity.\n\n## The Patriarchal Foundation: Structural Inequality and the Culture of Impunity\n\nPatriarchy in Bangladesh is not merely a set of attitudes; it is a structural system that creates and perpetuates unequal power dynamics, limiting women's access to education and employment, political participation, property ownership, and decision-making, while exposing them to discrimination and violence. The United Nations Population Fund ranks Bangladesh 131 out of 162 countries on its Gender Inequality Index, highlighting persistent gaps in health, empowerment, and labour market participation. This is a society in which women's subordinate roles are not incidental but foundational.\n\nRights activists in Bangladesh consistently identify this patriarchal mindset as the root cause of continued violence. Kamrun Nahar, a member of the Women's Affairs Commission, has stated plainly that \"the mindset of not treating women as equal human beings was one of the root causes behind the continued violence against women and girls,\" adding that \"the prevailing culture of impunity, social attitude towards girls and women, and victim-blaming are main reasons for the menace\". The pervasive patriarchy of Bangladeshi society is such that sexual abusers can enjoy political immunity, nurtured by a system that keeps women and girls trapped in a continuum of sexual and gender-based violence.\n\nThe culture of impunity is not an accident; it is a product of a legal and political order that overwhelmingly prioritises the reputations and futures of perpetrators over the safety and dignity of victims. Victim-blaming is endemic. A UNDP analysis notes that patriarchal society \"by itself creates a culture of impunity where perpetrators may be considered to be driven to commit acts of violence, especially sexual violence due to the behaviour, attire or conduct of the victims\". This logic—which locates culpability in the victim rather than the perpetrator—is the ideological scaffolding that permits sexual violence to continue largely unchecked.\n\nThe justice system compounds this impunity through abysmal conviction rates. Police statistics show that only 2.61% of women-related cases and 0.52% of child-related cases resulted in convictions in early 2025, compared with an overall criminal conviction rate of approximately 28%. A joint study by the Supreme Court of Bangladesh and BRAC found that only 3% of cases involving violence against women and children ended in conviction, while 70% resulted in acquittal. Of the 7,068 rape cases recorded in 2025, only around 3% ended with punishment, while nearly 70% resulted in acquittal. Over 150,000 cases involving women and children remain pending nationwide, with each specialised tribunal handling more than 1,500 cases, overwhelming judges and staff and rendering the statutory 180-day deadline for trial completion a dead letter. Survivors are trapped in a legal limbo that can drag on for five years or more, during which witnesses become unavailable, evidence deteriorates, and victims face pressure to withdraw complaints.\n\nThis institutional failure is compounded by the fact that certain offences, such as rape and sexual abuse, are associated with shame and social stigma for the victim, which makes many survivors refrain from reporting such crimes. Even the medical-legal process can retraumatise survivors: the practice of two-finger tests, for example, is deeply embedded in patriarchal values where female sexual morality is prioritised in assessing the legitimacy of a rape claim. The result is a near-total breakdown in accountability. As one analysis concludes, \"the law promises speed, but the system struggles to deliver\".\n\n## The Rape Epidemic: Numbers Behind the Crisis\n\nThe scale of sexual violence in Bangladesh has escalated dramatically in recent years, and the data reveal not only a surge in incidents but a disturbing shift in who is targeted.\n\nIn 2025, the country saw 786 documented cases of rape and gang rape, a staggering 52.3% increase from the previous year. Of these, 543 were girls under 18, reflecting a nearly 48% rise in child victims, while gang rapes alone accounted for 179 incidents. Police headquarters data corroborates the alarm: 7,068 rape cases filed in 2025, up from 5,570 in 2024. The trend has accelerated into 2026. Ain o Salish Kendra (ASK) reported 35 rape cases in January 2026 alone—25 single rapes and 10 gang rapes—with 13 victims aged 12 or younger. At least 23 minor girls and nine women were raped in February 2026, while 17 minor girls and 14 women were raped in January. Between January 2025 and February 2026, a total of 815 rape cases were reported, of which 366 involved minors aged 18 or less. In the first seven months of 2026 alone, 485 child rape cases were registered—a nearly 49% increase compared to the same period in 2025 and a nearly 98% increase compared to 2024.\n\nThese figures represent only reported cases. Activists consistently note massive underreporting due to stigma, fear of reprisal, weak policing, and societal pressure, meaning the true numbers likely run far higher. Even as government officials claim a decrease in rape incidents in parliamentary statements, the documentation from human rights organisations and media monitoring paints a starkly different picture of a crisis spiralling beyond control.\n\nThe targeting of children is perhaps the most harrowing dimension of this epidemic. In 2025, nearly 70% of all rape victims were girls under the age of eighteen. ASK recorded cases in which 48 children under the age of six had been raped in January–June 2025, compared to 14 cases in the same period in 2024; 86 cases of victims aged 7–12, compared to 40; and 94 cases of victims aged 13–18, compared to 50. The brutality extends beyond the act itself: in Narsingdi, a 15-year-old girl was abducted in front of her father and murdered on February 25, 2026, two weeks after she had been raped. When her family attempted to go to the police station after the rape, the perpetrators intercepted them and forced them to return home. A union parishad member settled the matter through social arbitration. Because the girl was still being stalked, her father decided to move her to safety—and on the way, they were intercepted, the girl abducted and killed. In a separate incident, a seven-year-old girl was found with her throat slit at Sitakunda Eco Park, having been subjected to attempted rape.\n\nThese cases illustrate not only the depravity of the violence but the systemic failure to protect victims and hold perpetrators accountable. In case after case, the pattern repeats: assault, followed by pressure to settle informally, followed by further violence, and ultimately by the loss of life.\n\n## Harassment and Molestation: The Everyday Terror of Public Space\n\nWhile rape represents the most extreme manifestation of patriarchal violence, it is the pervasive, quotidian nature of sexual harassment that most directly shapes women's daily lives and restricts their mobility. Sexual harassment remains widespread in Bangladesh, with 84% of women in general and 76% of female students reporting experiences in workplaces, public spaces, and educational institutions. In public transport specifically, the figures are similarly damning: a 2024 BRAC study found that nearly 79% of female commuters have experienced sexual harassment on public transport, with 60% feeling traumatised and approximately one in every six female commuters facing sexual harassment daily. A 2022 survey found that 87% of women surveyed had experienced harassment at least once, while 36% said they regularly faced sexual harassment on public transport. According to ActionAid Bangladesh, 84% of women have experienced sexual harassment on public transport at some point in their lives.\n\nA cross-sectional study of 504 women conducted in March–April 2025 provides granular insight into the mechanics of this harassment and its consequences for mobility. According to the study, 34% of respondents faced verbal harassment during travel, 8% faced physical harassment, and 21% faced both types of harassment. Only 16% felt safe all the time, while more than half did not go to certain places for fear of harassment. Critically, 60% were prevented from going out alone, and 17% from engaging in community activities. Only 30% of victims reported to legal authorities. The study revealed that \"a significant proportion of women experience harassment—both verbal and physical—during travel, with buses, rickshaws, and walking\" being the primary contexts in which it occurs.\n\nThe situation is particularly acute on public transport, where crowded conditions provide cover for predatory behaviour. Women passengers report that \"incidents of inappropriate touching, deliberate physical contact and sexual harassment regularly occur taking advantage of overcrowded buses\". The lack of space and constant pushing makes women more vulnerable to unwanted touching and other forms of harassment. Even women-only bus services, introduced as a partial remedy, cannot solve the wider problem: one analysis notes that Dhaka's new pink bus service \"offers women a safer and more comfortable way to travel, but it cannot solve the wider problem of harassment and insecurity\". Moreover, the pink buses themselves face operational challenges, including long wait times, sparse schedules, and \"deeply entrenched hostility from a male-dominated transport ecosystem\".\n\nLong-distance travel carries particularly severe risks. Highway robberies in which criminal gangs board buses, take control of them using knives and machetes, loot passengers, and sexually assault female passengers have become a recurring nightmare. In February 2025, several women were assaulted during such a robbery on the Dhaka–Tangail route. Despite protests demanding safety for women in public spaces and the deployment of additional police forces along northern routes, a strikingly similar incident occurred just three months later on the same route. The case statement for the May 2025 robbery described how robbers boarded the bus posing as passengers, took control of it, looted passengers, and sexually assaulted several female passengers, driving the bus for several hours before disembarking. Similar incidents occurred in 2023 and 2022 as well, yet trials have yet to begin due to procedural and legal loopholes, and lax enforcement clearly emboldens criminals.\n\nThe fear extends beyond physical spaces into the digital realm. A study on technology-facilitated sexual harassment among young-adult female students in Bangladesh found that nearly half of respondents (46.1%) reported experiencing such harassment, with the prevalence of suicidal thoughts, moderate to severe distress, stress, and anxiety ranging from 47.7% to 78.2%. Among women journalists, 60% reported verbal harassment compared with 9% of men, while online harassment was reported by 48% of women and 15% of men, and physical harassment by 24% of women and 7% of men.\n\n## The Deterrence Effect: How Fear Restructures Mobility and Travel\n\nThe cumulative effect of pervasive sexual violence and harassment is a profound restructuring of women's relationship to public space—and, by extension, of family travel decisions and the tourism sector as a whole.\n\nInternational travel advisories explicitly warn women against travelling alone in Bangladesh. The French Ministry for Europe and Foreign Affairs advises that from arrival in Bangladesh, it is essential, particularly for women and especially those travelling alone, to take certain precautions, strongly advising women not to go out alone in the evening and to avoid finding themselves alone with a taxi driver, for example. Italian travel advisories similarly recommend particular caution for women travelling alone or in small groups, advising against using public transport or occasional means of transport, against accompanying strangers, and against isolated areas at any hour of the day or night. The U.S. Department of State assesses that travellers should reconsider travel to Bangladesh due to crime, terrorism, civil unrest, and kidnapping, with a Crime Indicator indicating widespread violent crime and/or organized crime and limited local law enforcement capacity to respond to serious crimes.\n\nThese official warnings reflect the lived reality of women in Bangladesh. The study on women's mobility and public harassment found that 60% of women were prevented from going out alone, and more than half did not go to certain places for fear. A woman in her 30s from Dhaka has likened the situation to \"unseen chains of fear,\" describing how the constant threat of harassment and assault constrains her movement and choices. The United Nations Development Programme has noted that the kind of obstacles women face in terms of mobility and due to people's behaviour is \"unimaginable,\" with women workers living in constant fear of losing their jobs or being silenced.\n\nFor solo female travellers, the situation is particularly fraught. A female tourist who set out to travel across Bangladesh on foot was harassed in Lalmonirhat, with police arresting a local man who allegedly harassed her and attempted to outrage her modesty. In another incident, a female tourist travelling on foot in Bangladesh was harassed by a 31-year-old local resident when she sought to use a toilet at a private residence. Even at points of departure, women travelling alone face institutional harassment: immigration officials have subjected unmarried women travelling abroad to intrusive questions about their personal lives, with three young women stopped from travelling to Nepal and sent back from the airport, prompting them to move the High Court.\n\nThe deterrence effect extends to families. In a particularly telling incident in Cox's Bazar, a woman visiting with her husband and eight-month-old child was raped. The district administration subsequently cancelled a separate zone for female and children tourists on Cox's Bazar sea beach—a zone that had been inaugurated only hours earlier. This episode encapsulates the contradictory impulses at work: the recognition that women and children need dedicated safe spaces, followed by the retraction of that recognition in the face of the very violence it was designed to address. For families contemplating travel within Bangladesh, the message is unambiguous: even a woman accompanied by her husband and infant is not safe.\n\nThe tourism sector has begun to recognise the economic consequences of this safety deficit. A government tourism portal notes that when foreign investors see that a woman can travel alone in a country, they will think the country is quite safe and suitable for investment—implying that the converse is also true. The 2025 revision of the National Tourism Policy moves toward regulating tour operators and online travel agencies, and there are proposals for female-staffed floors and verified-safe listings for women travellers, but these remain nascent responses to a deep structural problem.\n\n## Conclusion: The Cost of Patriarchy\n\nThe combination of patriarchy as a structural system, rape as its most violent expression, and harassment as its quotidian enforcement mechanism has produced in Bangladesh a society in which women's freedom of movement is fundamentally compromised. The consequences are not confined to individual women; they ripple outward to families, communities, and the national economy. A country that cannot ensure that a child is safe walking to school, that a woman can travel to work without being molested, or that a family can visit a beach without fear of sexual assault is a country that is failing at the most basic level of governance.\n\nThe data presented here—the 52.3% surge in documented rape cases, the 3% conviction rate, the 84% prevalence of sexual harassment, the 60% of women prevented from going out alone, the international travel advisories warning women against solo travel—are not discrete problems requiring discrete solutions. They are interconnected symptoms of a patriarchal order that assigns women subordinate status and then punishes them for venturing beyond it. Until that order is dismantled—through legal reform that prioritises survivor justice over perpetrator impunity, through the enforcement of existing laws, through the expansion and resourcing of specialised tribunals, through comprehensive sexuality education that challenges misogynistic norms, and through a sustained national campaign against sexual violence—the retreat of women and families from public space will continue.\n\nThe challenge is immense, but the path forward is clear. As Kamrun Nahar has argued, there is a need for \"a serious and effective national campaign against misogyny and violence against women to create awareness,\" with measures to protect women and children outlined in the government's work plan. The question is not whether Bangladesh can afford such a campaign, but whether it can afford not to. Every woman who retreats from public life, every family that cancels a trip, every tourist who chooses a different destination represents not only a loss of freedom but a loss of the social and economic vitality that depends on the full participation of half the population. Patriarchy, in this sense, is not only a curse for women; it is a curse for the nation as a whole.",
+      "bodyHeadings": [
+        {
+          "id": "sec-1",
+          "level": 2,
+          "text": "Introduction: A National Emergency in the Making",
+          "number": "01"
+        },
+        {
+          "id": "sec-2",
+          "level": 2,
+          "text": "The Patriarchal Foundation: Structural Inequality and the Culture of Impunity",
+          "number": "02"
+        },
+        {
+          "id": "sec-3",
+          "level": 2,
+          "text": "The Rape Epidemic: Numbers Behind the Crisis",
+          "number": "03"
+        },
+        {
+          "id": "sec-4",
+          "level": 2,
+          "text": "Harassment and Molestation: The Everyday Terror of Public Space",
+          "number": "04"
+        },
+        {
+          "id": "sec-5",
+          "level": 2,
+          "text": "The Deterrence Effect: How Fear Restructures Mobility and Travel",
+          "number": "05"
+        },
+        {
+          "id": "sec-6",
+          "level": 2,
+          "text": "Conclusion: The Cost of Patriarchy",
+          "number": "06"
+        }
+      ],
+      "blockCount": 32,
+      "headingCount": 6,
+      "markdownSha256": "815cb0e141391261b7c257d6df3a159ab969404e015726d790b00f97f7746f4c"
+    },
+    {
+      "legacyId": "post-period",
+      "slug": "why-does-half-the-population-bleed-in-silence",
+      "dispatchNumber": "03",
+      "contentKind": "essay",
+      "categorySlug": "society",
+      "tagLabel": "Society & Health",
+      "visualMode": "illustration",
+      "title": "Why Does Half the Population Bleed in Silence? The Period Chapter Bangladesh's Classrooms Forgot to Teach — And Every Brother, Father, Son, Husband, and Boyfriend Needs to Read",
+      "shortTitle": "Why Does Half the Population Bleed in Silence?",
+      "coverLines": [
+        "BLEED IN",
+        "SILENCE"
+      ],
+      "coverAccentLine": "BLEED IN",
+      "subtitle": "Every single month, roughly half the people in Bangladesh and South Asia who are of reproductive age go through something completely normal — yet it remains one of the most unspeakable subjects in the region.",
+      "excerpt": "Every single month, roughly half the people in Bangladesh and South Asia who are of reproductive age go through something biologically unremarkable — and yet classrooms skip it, shops hide it, and silence endures.",
+      "publishedAt": "2026-09-09T00:00:00.000Z",
+      "asOfNote": null,
+      "readTimeMinutes": 8,
+      "featured": false,
+      "sensitivityNote": null,
+      "heroMediaKey": null,
+      "illustrationMediaKey": "legacy/period-crescent.webp",
+      "insetMediaKey": null,
+      "insetMeta": null,
+      "stats": [
+        {
+          "value": "32%",
+          "label": "Knew beforehand",
+          "detail": "Girls aware before their first period (UNICEF)",
+          "barPct": 32,
+          "tone": "verdigris"
+        },
+        {
+          "value": "69%",
+          "label": "Felt scared",
+          "detail": "Among girls caught unprepared",
+          "barPct": 69,
+          "tone": "rust"
+        },
+        {
+          "value": "6%",
+          "label": "Schools teaching it",
+          "detail": "Delivering real health & hygiene education",
+          "barPct": 8,
+          "tone": "amber"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNICEF (2021–2022)",
+          "note": "Menstrual hygiene awareness & school absenteeism data"
+        },
+        {
+          "label": "World Bank (2017)",
+          "note": "Bangladesh school health & hygiene survey"
+        },
+        {
+          "label": "Global Health Action (2021)",
+          "note": "South Asian menstrual stigma & access research"
+        },
+        {
+          "label": "Public Health Challenges / Wiley (2026)",
+          "note": "Rural & climate-flood vulnerability findings"
+        },
+        {
+          "label": "National Menstrual Hygiene Management Strategy (2021)",
+          "note": "Government of Bangladesh & UNICEF"
+        }
+      ],
+      "searchKeywords": "menstruation period health silence stigma classroom shorom lojja unicef world bank pads hygiene education south asia",
+      "bodyBlocks": [
+        {
+          "type": "paragraph",
+          "id": "blk-1",
+          "text": "So here's the question worth sitting with for a second: how does something this universal end up this unspoken?"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-2",
+          "text": "This isn't a \"women's issue\" tucked away in a corner of health class. It's a subject that touches every household — because every man alive was born from a woman who menstruated, was likely raised alongside a sister, mother, wife, daughter, or friend who does, and will, at some point, be standing in a room where someone he loves is in pain, embarrassed, or simply needs a pack of pads bought without twenty questions attached. And yet, in classrooms across Bangladesh and much of South Asia, the chapter on menstruation is the one page teachers turn past a little too quickly, textbooks mention a little too vaguely, and coaching centers skip entirely because — let's be honest — it was never going to be on the exam."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-3",
+          "text": "This blog is an attempt to say the word out loud. Repeatedly. Unapologetically. Because silence has a cost, and it's not the men in the family who are paying it."
+        },
+        {
+          "type": "heading",
+          "id": "blk-4",
+          "level": 2,
+          "text": "The Question Nobody Asks Out Loud",
+          "anchor": "sec-1"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-5",
+          "text": "Ask most adult men in Bangladesh to explain what actually happens during a menstrual cycle, and you'll get a shrug, a nervous laugh, or a vague reference to \"that time of the month.\" Ask them why their sister, wife, or daughter sometimes doubles over in pain, avoids the kitchen, or goes quiet for a few days, and the answer is often silence dressed up as respect — as if not knowing is somehow more polite than knowing and caring."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-6",
+          "text": "That silence isn't accidental. It's inherited. It's been passed down the way old furniture is passed down — nobody remembers why it's shaped that way, but nobody rearranges it either."
+        },
+        {
+          "type": "heading",
+          "id": "blk-7",
+          "level": 2,
+          "text": "\"Shorom-Lojja\": The Shame We Inherited, Not Chose",
+          "anchor": "sec-2"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-8",
+          "text": "Bangladeshi researchers studying menstrual health in rural schools have a term for this deeply held cultural instinct toward silence and modesty: *shorom-lojja* — a culturally enforced norm of shame and restraint that governs what can and cannot be said, especially about the body, especially by or in front of women. It's not written into any law. It doesn't need to be. It lives in the way mothers whisper instructions to daughters, in the way a stained cloth is hidden rather than washed openly, in the way a girl learns to apologize with her body language before she's even done anything wrong."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-9",
+          "text": "Researchers studying rural communities across Bangladesh and South Asia have documented an entire ecosystem of restrictions that follow a menstruating woman or girl: she may be kept from entering the kitchen, discouraged from going outside, restricted from bathing normally, or even avoided physically by others in the household — practices rooted in old beliefs that treat menstruation less like biology and more like a contagion or a curse. None of these restrictions have any grounding in medicine. All of them have staying power because nobody — least of all the men in the house — was ever taught to question them."
+        },
+        {
+          "type": "heading",
+          "id": "blk-10",
+          "level": 2,
+          "text": "The Textbook Chapter That Exists on Paper Only",
+          "anchor": "sec-3"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-11",
+          "text": "Here's where it gets almost absurd: menstruation is technically in the curriculum. Governments have written it into national frameworks. Biology books have a page for it. And yet, study after study on Bangladeshi classrooms finds the same pattern — the subject is \"biologically recognized but socially censored.\" It exists on paper. It rarely survives contact with an actual classroom."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-12",
+          "text": "A few things researchers have consistently found:"
+        },
+        {
+          "type": "list",
+          "id": "blk-13",
+          "style": "bullet",
+          "items": [
+            "In a nationally cited survey, only around 6 percent of schools in Bangladesh were found to provide any real health and hygiene education at all — the topic exists in policy far more than it exists in practice.",
+            "A study analyzing anonymous questions submitted by Bangladeshi schoolchildren found that current textbooks largely exclude the practical, real-life side of menstruation — how to actually manage it, what's normal, what to do when it starts unexpectedly — leaving students to fill the gaps with rumor, fear, or silence.",
+            "Teachers themselves openly admit the problem. In interviews and pilot studies across Bangladeshi schools, teachers have described feeling embarrassed, underprepared, and unsupported when it comes to teaching puberty and menstruation — some unsure how to even respond to common myths, like the belief that a menstruating girl shouldn't cook.",
+            "One research team studying Bangladeshi teachers went as far as recommending that menstrual and puberty education be tied directly to national examinations — on the theory that if it isn't tested, it simply won't be taught with any seriousness. In an education culture built around exams and coaching centers, a chapter with no marks attached is a chapter with no urgency attached."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-14",
+          "text": "That last point deserves its own sentence: in a system where coaching centers exist to drill students on exactly what will be asked and nothing else, an untested chapter is functionally an invisible chapter. It's not that the information doesn't exist. It's that the entire architecture of exam-driven education has quietly decided it doesn't matter enough to teach properly — in school, in college, or in the coaching classes that shape so much of a student's real education in this region."
+        },
+        {
+          "type": "heading",
+          "id": "blk-15",
+          "level": 2,
+          "text": "The Numbers Behind the Whisper",
+          "anchor": "sec-4"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-16",
+          "text": "Statistics rarely capture lived experience, but they're useful for showing just how widespread this \"personal\" problem actually is."
+        },
+        {
+          "type": "list",
+          "id": "blk-17",
+          "style": "bullet",
+          "items": [
+            "**Only about 32 percent** of girls in Bangladesh knew what menstruation was before it happened to them for the first time, according to UNICEF-cited national data — meaning roughly two out of three girls experience their first period with little to no idea what's happening to their own body.",
+            "Of those caught off guard, **69 percent** said they felt scared the first time it happened — not curious, not neutral, but frightened, in a moment that should have been met with information and reassurance instead.",
+            "**Nearly one in three girls** in Bangladesh miss around two and a half days of school every month because of their periods — a monthly, recurring loss of education driven not by illness, but by stigma and a lack of safe, private facilities.",
+            "**More than half of women** in Bangladesh — and more than two-thirds of women in neighboring Nepal — report that they don't participate in ordinary daily activities while menstruating, whether that's cooking, socializing, praying, or simply moving freely through their own home.",
+            "Globally, an estimated **500 million people** lack adequate access to menstrual products and the facilities needed to manage their periods safely and with dignity — and South Asia carries a heavy share of that number."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-18",
+          "text": "These aren't abstract figures. Each percentage point is a girl sitting out of class, a woman quietly excusing herself from a family gathering, a wife enduring pain nobody in the house has been taught to notice."
+        },
+        {
+          "type": "heading",
+          "id": "blk-19",
+          "level": 2,
+          "text": "What Silence Actually Costs",
+          "anchor": "sec-5"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-20",
+          "text": "The consequences of this silence aren't limited to embarrassment. They compound."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-21",
+          "text": "**Lost education.** Missing multiple days of school every month, semester after semester, year after year, adds up to a real, measurable education gap — one that disproportionately affects girls' futures, confidence, and independence."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-22",
+          "text": "**Health risks.** Without accurate information or affordable products, many women and girls in Bangladesh — especially in flood-affected and rural areas — resort to using old cloth, rags, or newspaper during their periods. Improperly washed or dried materials, often hidden out of shame rather than dried openly in the sun, have been linked to urinary and reproductive infections. During floods and emergencies, the problem intensifies sharply, as sanitation facilities disappear entirely."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-23",
+          "text": "**A supply chain built on shame, not logistics.** One story shared by UNICEF Bangladesh captures this perfectly: because most shopkeepers selling sanitary products are men, a girl who needs pads often cannot buy them herself. She tells her mother. Her mother tells the father. The father buys the pads and hands them back to the mother, who finally gives them to the daughter. If any one link in that chain forgets, hesitates, or is unavailable — the girl simply goes without. A basic hygiene product, gated behind three layers of second-hand embarrassment, entirely because one man in a shop and one man in the house were never taught that this is just... a purchase."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-24",
+          "text": "**Emotional weight.** Fear, shame, and isolation during a recurring, unavoidable biological process take a quiet mental toll — one rarely acknowledged because acknowledging it would require talking about the thing itself."
+        },
+        {
+          "type": "heading",
+          "id": "blk-25",
+          "level": 2,
+          "text": "\"Not a Girls' Issue\": The Case for Every Man in the Room",
+          "anchor": "sec-6"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-26",
+          "text": "This is usually where these conversations get filed away — as something for mothers to explain to daughters, women to discuss among themselves, \"not really a men's topic.\" But that framing is exactly the problem, and it falls apart the moment you look at who's actually in the room when it matters."
+        },
+        {
+          "type": "heading",
+          "id": "blk-27",
+          "level": 3,
+          "text": "For the Brother",
+          "anchor": "sec-7"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-28",
+          "text": "A sister's first period often arrives with fear before it arrives with understanding — remember, roughly 7 in 10 Bangladeshi girls describe feeling scared, not informed. A brother who understands what's happening isn't a bystander to that fear; he's often the one who can normalize it with a shrug instead of a smirk, who can hand over money for pads without turning it into a whispered family drama, who doesn't make a sister feel like she's done something wrong by simply existing in her own body that week."
+        },
+        {
+          "type": "heading",
+          "id": "blk-29",
+          "level": 3,
+          "text": "For the Dad Raising a Daughter (or a Son)",
+          "anchor": "sec-8"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-30",
+          "text": "A father who understands menstruation can be the difference between a daughter who feels prepared and one who feels ambushed by her own body. He can be the one who makes sure pads are always in the house before they're urgently needed, who doesn't flinch or delegate the topic entirely to \"her mother's job,\" who models — for a son watching, too — that this is a normal biological fact, not a shameful secret to be managed around."
+        },
+        {
+          "type": "heading",
+          "id": "blk-31",
+          "level": 3,
+          "text": "For the Son Who Grew Up Watching His Mother Hide",
+          "anchor": "sec-9"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-32",
+          "text": "Many men grew up watching their mothers manage periods in total secrecy — hiding cloth, whispering explanations, absorbing pain quietly so as not to \"bother\" anyone. A son who understands what his mother actually goes through, and why she sometimes needs rest, quiet, or simply less to carry that week, can offer something rare: care without being asked, because he finally understands what he's caring about."
+        },
+        {
+          "type": "heading",
+          "id": "blk-33",
+          "level": 3,
+          "text": "For the Husband",
+          "anchor": "sec-10"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-34",
+          "text": "A husband who understands the menstrual cycle isn't just being thoughtful — he's building a marriage on actual understanding rather than tolerated mystery. Recognizing period pain as real physical pain (not moodiness to be managed around), knowing when rest is needed rather than resented, and being able to simply pick up pads at the store without ceremony all quietly signal something bigger: that his wife's body isn't a topic too awkward for him to know about."
+        },
+        {
+          "type": "heading",
+          "id": "blk-35",
+          "level": 3,
+          "text": "For the Boyfriend and the Friend",
+          "anchor": "sec-11"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-36",
+          "text": "Outside of family, this matters just as much. A boyfriend or close friend who understands periods can be the difference between a partner who feels safe mentioning she's in pain, and one who learns to hide it because past reactions taught her it wasn't worth mentioning. Small things — not treating the topic as disgusting, not joking about it at someone's expense, offering a hot water bottle or simply asking \"do you need anything?\" — build the kind of trust that most South Asian relationships are never explicitly taught to build around this subject."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-37",
+          "text": "None of this requires a medical degree. It requires basic, accurate knowledge and the willingness to treat a normal bodily process as exactly that — normal."
+        },
+        {
+          "type": "heading",
+          "id": "blk-38",
+          "level": 2,
+          "text": "What Changing the Story Actually Looks Like",
+          "anchor": "sec-12"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-39",
+          "text": "The good news is that this isn't being ignored everywhere. In 2021, UNICEF worked with the Government of Bangladesh to develop a National Menstrual Hygiene Management Strategy, explicitly designed to weave menstrual education into school lessons for both girls and boys — not as a separate, hidden lesson for one gender, but as shared, ordinary knowledge. Efforts are underway to build private, hygienic school facilities, install sanitary pad vending machines in health centers, and train teachers to handle the subject with less discomfort and more confidence."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-40",
+          "text": "Public health researchers have also pushed for a very specific, very practical fix: tie menstrual and puberty education to the exam system itself. If a subject is tested, coaching centers teach it, teachers prepare for it, and students take it seriously — the same logic that currently keeps this chapter out of serious study could just as easily bring it in."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-41",
+          "text": "But policy alone doesn't rewrite culture. That part happens at home, one conversation at a time — often started by the men willing to ask the \"awkward\" question instead of avoiding it."
+        },
+        {
+          "type": "heading",
+          "id": "blk-42",
+          "level": 2,
+          "text": "A Short, Honest To-Do List for the Men Reading This",
+          "anchor": "sec-13"
+        },
+        {
+          "type": "list",
+          "id": "blk-43",
+          "style": "bullet",
+          "items": [
+            "**Learn the basics.** You don't need a textbook — a five-minute honest search on what a menstrual cycle actually is will put you ahead of most men in your position.",
+            "**Normalize the word.** Say \"period\" instead of a euphemism whispered behind a hand. Language sets the tone for how seriously something is taken.",
+            "**Keep supplies stocked, no announcement needed.** If there's a woman in your household, having pads available before they're urgently needed removes one small daily source of stress.",
+            "**Buy them yourself, without ceremony.** Walking up to a counter and buying sanitary pads is not embarrassing. Treat it exactly as ordinary as buying soap — because it is.",
+            "**Don't dismiss the pain.** Period pain can be genuinely severe. \"You're fine\" is rarely the right response; \"do you need rest, heat, or medicine?\" usually is.",
+            "**Correct the myths when you hear them.** If someone repeats an old belief about menstruating women being \"unclean\" or unable to cook, that's a small, low-stakes moment to gently push back.",
+            "**Ask, don't assume.** Every woman's experience with her cycle is different. A little curiosity, expressed respectfully, goes further than silence ever will.",
+            "**Talk to the next generation.** If you're raising a son, teach him this early. If you're raising a daughter, make sure fear isn't her first teacher."
+          ]
+        },
+        {
+          "type": "heading",
+          "id": "blk-44",
+          "level": 2,
+          "text": "The Last Word",
+          "anchor": "sec-14"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-45",
+          "text": "There is nothing shameful about a biological process that every single human being on this planet exists because of. What's genuinely embarrassing is a curriculum that skips it, a coaching culture that ignores it because it isn't graded, and generations of men who were never given the chance to simply know — and so learned to look away instead."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-46",
+          "text": "Breaking a silence this old doesn't require a grand gesture. It requires brothers who don't flinch, fathers who prepare instead of avoid, sons who understand what their mothers carried quietly, husbands who show up with more than tolerance, and friends who make space instead of jokes."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-47",
+          "text": "Half the population bleeds. It's long past time the other half stopped pretending not to notice."
+        },
+        {
+          "type": "callout",
+          "id": "blk-48",
+          "tone": "source",
+          "text": "Sources referenced: UNICEF (2021–2022 Bangladesh Menstrual Hygiene Management data and Fact Sheet on Menstrual Health and Hygiene), the World Bank (2017 survey on school health and hygiene education in Bangladesh), Global Health Action (2021, teachers' perspectives on menstrual hygiene and puberty education in Bangladeshi schools), Public Health Challenges / Wiley (2026, study on cultural silence and menstrual hygiene management in rural Bangladeshi schools), and peer-reviewed research on menstrual hygiene management in flood-affected and rural Bangladesh."
+        }
+      ],
+      "bodyMarkdown": "So here's the question worth sitting with for a second: how does something this universal end up this unspoken?\n\nThis isn't a \"women's issue\" tucked away in a corner of health class. It's a subject that touches every household — because every man alive was born from a woman who menstruated, was likely raised alongside a sister, mother, wife, daughter, or friend who does, and will, at some point, be standing in a room where someone he loves is in pain, embarrassed, or simply needs a pack of pads bought without twenty questions attached. And yet, in classrooms across Bangladesh and much of South Asia, the chapter on menstruation is the one page teachers turn past a little too quickly, textbooks mention a little too vaguely, and coaching centers skip entirely because — let's be honest — it was never going to be on the exam.\n\nThis blog is an attempt to say the word out loud. Repeatedly. Unapologetically. Because silence has a cost, and it's not the men in the family who are paying it.\n\n## The Question Nobody Asks Out Loud\n\nAsk most adult men in Bangladesh to explain what actually happens during a menstrual cycle, and you'll get a shrug, a nervous laugh, or a vague reference to \"that time of the month.\" Ask them why their sister, wife, or daughter sometimes doubles over in pain, avoids the kitchen, or goes quiet for a few days, and the answer is often silence dressed up as respect — as if not knowing is somehow more polite than knowing and caring.\n\nThat silence isn't accidental. It's inherited. It's been passed down the way old furniture is passed down — nobody remembers why it's shaped that way, but nobody rearranges it either.\n\n## \"Shorom-Lojja\": The Shame We Inherited, Not Chose\n\nBangladeshi researchers studying menstrual health in rural schools have a term for this deeply held cultural instinct toward silence and modesty: *shorom-lojja* — a culturally enforced norm of shame and restraint that governs what can and cannot be said, especially about the body, especially by or in front of women. It's not written into any law. It doesn't need to be. It lives in the way mothers whisper instructions to daughters, in the way a stained cloth is hidden rather than washed openly, in the way a girl learns to apologize with her body language before she's even done anything wrong.\n\nResearchers studying rural communities across Bangladesh and South Asia have documented an entire ecosystem of restrictions that follow a menstruating woman or girl: she may be kept from entering the kitchen, discouraged from going outside, restricted from bathing normally, or even avoided physically by others in the household — practices rooted in old beliefs that treat menstruation less like biology and more like a contagion or a curse. None of these restrictions have any grounding in medicine. All of them have staying power because nobody — least of all the men in the house — was ever taught to question them.\n\n## The Textbook Chapter That Exists on Paper Only\n\nHere's where it gets almost absurd: menstruation is technically in the curriculum. Governments have written it into national frameworks. Biology books have a page for it. And yet, study after study on Bangladeshi classrooms finds the same pattern — the subject is \"biologically recognized but socially censored.\" It exists on paper. It rarely survives contact with an actual classroom.\n\nA few things researchers have consistently found:\n\n- In a nationally cited survey, only around 6 percent of schools in Bangladesh were found to provide any real health and hygiene education at all — the topic exists in policy far more than it exists in practice.\n- A study analyzing anonymous questions submitted by Bangladeshi schoolchildren found that current textbooks largely exclude the practical, real-life side of menstruation — how to actually manage it, what's normal, what to do when it starts unexpectedly — leaving students to fill the gaps with rumor, fear, or silence.\n- Teachers themselves openly admit the problem. In interviews and pilot studies across Bangladeshi schools, teachers have described feeling embarrassed, underprepared, and unsupported when it comes to teaching puberty and menstruation — some unsure how to even respond to common myths, like the belief that a menstruating girl shouldn't cook.\n- One research team studying Bangladeshi teachers went as far as recommending that menstrual and puberty education be tied directly to national examinations — on the theory that if it isn't tested, it simply won't be taught with any seriousness. In an education culture built around exams and coaching centers, a chapter with no marks attached is a chapter with no urgency attached.\n\nThat last point deserves its own sentence: in a system where coaching centers exist to drill students on exactly what will be asked and nothing else, an untested chapter is functionally an invisible chapter. It's not that the information doesn't exist. It's that the entire architecture of exam-driven education has quietly decided it doesn't matter enough to teach properly — in school, in college, or in the coaching classes that shape so much of a student's real education in this region.\n\n## The Numbers Behind the Whisper\n\nStatistics rarely capture lived experience, but they're useful for showing just how widespread this \"personal\" problem actually is.\n\n- **Only about 32 percent** of girls in Bangladesh knew what menstruation was before it happened to them for the first time, according to UNICEF-cited national data — meaning roughly two out of three girls experience their first period with little to no idea what's happening to their own body.\n- Of those caught off guard, **69 percent** said they felt scared the first time it happened — not curious, not neutral, but frightened, in a moment that should have been met with information and reassurance instead.\n- **Nearly one in three girls** in Bangladesh miss around two and a half days of school every month because of their periods — a monthly, recurring loss of education driven not by illness, but by stigma and a lack of safe, private facilities.\n- **More than half of women** in Bangladesh — and more than two-thirds of women in neighboring Nepal — report that they don't participate in ordinary daily activities while menstruating, whether that's cooking, socializing, praying, or simply moving freely through their own home.\n- Globally, an estimated **500 million people** lack adequate access to menstrual products and the facilities needed to manage their periods safely and with dignity — and South Asia carries a heavy share of that number.\n\nThese aren't abstract figures. Each percentage point is a girl sitting out of class, a woman quietly excusing herself from a family gathering, a wife enduring pain nobody in the house has been taught to notice.\n\n## What Silence Actually Costs\n\nThe consequences of this silence aren't limited to embarrassment. They compound.\n\n**Lost education.** Missing multiple days of school every month, semester after semester, year after year, adds up to a real, measurable education gap — one that disproportionately affects girls' futures, confidence, and independence.\n\n**Health risks.** Without accurate information or affordable products, many women and girls in Bangladesh — especially in flood-affected and rural areas — resort to using old cloth, rags, or newspaper during their periods. Improperly washed or dried materials, often hidden out of shame rather than dried openly in the sun, have been linked to urinary and reproductive infections. During floods and emergencies, the problem intensifies sharply, as sanitation facilities disappear entirely.\n\n**A supply chain built on shame, not logistics.** One story shared by UNICEF Bangladesh captures this perfectly: because most shopkeepers selling sanitary products are men, a girl who needs pads often cannot buy them herself. She tells her mother. Her mother tells the father. The father buys the pads and hands them back to the mother, who finally gives them to the daughter. If any one link in that chain forgets, hesitates, or is unavailable — the girl simply goes without. A basic hygiene product, gated behind three layers of second-hand embarrassment, entirely because one man in a shop and one man in the house were never taught that this is just... a purchase.\n\n**Emotional weight.** Fear, shame, and isolation during a recurring, unavoidable biological process take a quiet mental toll — one rarely acknowledged because acknowledging it would require talking about the thing itself.\n\n## \"Not a Girls' Issue\": The Case for Every Man in the Room\n\nThis is usually where these conversations get filed away — as something for mothers to explain to daughters, women to discuss among themselves, \"not really a men's topic.\" But that framing is exactly the problem, and it falls apart the moment you look at who's actually in the room when it matters.\n\n### For the Brother\n\nA sister's first period often arrives with fear before it arrives with understanding — remember, roughly 7 in 10 Bangladeshi girls describe feeling scared, not informed. A brother who understands what's happening isn't a bystander to that fear; he's often the one who can normalize it with a shrug instead of a smirk, who can hand over money for pads without turning it into a whispered family drama, who doesn't make a sister feel like she's done something wrong by simply existing in her own body that week.\n\n### For the Dad Raising a Daughter (or a Son)\n\nA father who understands menstruation can be the difference between a daughter who feels prepared and one who feels ambushed by her own body. He can be the one who makes sure pads are always in the house before they're urgently needed, who doesn't flinch or delegate the topic entirely to \"her mother's job,\" who models — for a son watching, too — that this is a normal biological fact, not a shameful secret to be managed around.\n\n### For the Son Who Grew Up Watching His Mother Hide\n\nMany men grew up watching their mothers manage periods in total secrecy — hiding cloth, whispering explanations, absorbing pain quietly so as not to \"bother\" anyone. A son who understands what his mother actually goes through, and why she sometimes needs rest, quiet, or simply less to carry that week, can offer something rare: care without being asked, because he finally understands what he's caring about.\n\n### For the Husband\n\nA husband who understands the menstrual cycle isn't just being thoughtful — he's building a marriage on actual understanding rather than tolerated mystery. Recognizing period pain as real physical pain (not moodiness to be managed around), knowing when rest is needed rather than resented, and being able to simply pick up pads at the store without ceremony all quietly signal something bigger: that his wife's body isn't a topic too awkward for him to know about.\n\n### For the Boyfriend and the Friend\n\nOutside of family, this matters just as much. A boyfriend or close friend who understands periods can be the difference between a partner who feels safe mentioning she's in pain, and one who learns to hide it because past reactions taught her it wasn't worth mentioning. Small things — not treating the topic as disgusting, not joking about it at someone's expense, offering a hot water bottle or simply asking \"do you need anything?\" — build the kind of trust that most South Asian relationships are never explicitly taught to build around this subject.\n\nNone of this requires a medical degree. It requires basic, accurate knowledge and the willingness to treat a normal bodily process as exactly that — normal.\n\n## What Changing the Story Actually Looks Like\n\nThe good news is that this isn't being ignored everywhere. In 2021, UNICEF worked with the Government of Bangladesh to develop a National Menstrual Hygiene Management Strategy, explicitly designed to weave menstrual education into school lessons for both girls and boys — not as a separate, hidden lesson for one gender, but as shared, ordinary knowledge. Efforts are underway to build private, hygienic school facilities, install sanitary pad vending machines in health centers, and train teachers to handle the subject with less discomfort and more confidence.\n\nPublic health researchers have also pushed for a very specific, very practical fix: tie menstrual and puberty education to the exam system itself. If a subject is tested, coaching centers teach it, teachers prepare for it, and students take it seriously — the same logic that currently keeps this chapter out of serious study could just as easily bring it in.\n\nBut policy alone doesn't rewrite culture. That part happens at home, one conversation at a time — often started by the men willing to ask the \"awkward\" question instead of avoiding it.\n\n## A Short, Honest To-Do List for the Men Reading This\n\n- **Learn the basics.** You don't need a textbook — a five-minute honest search on what a menstrual cycle actually is will put you ahead of most men in your position.\n- **Normalize the word.** Say \"period\" instead of a euphemism whispered behind a hand. Language sets the tone for how seriously something is taken.\n- **Keep supplies stocked, no announcement needed.** If there's a woman in your household, having pads available before they're urgently needed removes one small daily source of stress.\n- **Buy them yourself, without ceremony.** Walking up to a counter and buying sanitary pads is not embarrassing. Treat it exactly as ordinary as buying soap — because it is.\n- **Don't dismiss the pain.** Period pain can be genuinely severe. \"You're fine\" is rarely the right response; \"do you need rest, heat, or medicine?\" usually is.\n- **Correct the myths when you hear them.** If someone repeats an old belief about menstruating women being \"unclean\" or unable to cook, that's a small, low-stakes moment to gently push back.\n- **Ask, don't assume.** Every woman's experience with her cycle is different. A little curiosity, expressed respectfully, goes further than silence ever will.\n- **Talk to the next generation.** If you're raising a son, teach him this early. If you're raising a daughter, make sure fear isn't her first teacher.\n\n## The Last Word\n\nThere is nothing shameful about a biological process that every single human being on this planet exists because of. What's genuinely embarrassing is a curriculum that skips it, a coaching culture that ignores it because it isn't graded, and generations of men who were never given the chance to simply know — and so learned to look away instead.\n\nBreaking a silence this old doesn't require a grand gesture. It requires brothers who don't flinch, fathers who prepare instead of avoid, sons who understand what their mothers carried quietly, husbands who show up with more than tolerance, and friends who make space instead of jokes.\n\nHalf the population bleeds. It's long past time the other half stopped pretending not to notice.\n\n*Sources referenced: UNICEF (2021–2022 Bangladesh Menstrual Hygiene Management data and Fact Sheet on Menstrual Health and Hygiene), the World Bank (2017 survey on school health and hygiene education in Bangladesh), Global Health Action (2021, teachers' perspectives on menstrual hygiene and puberty education in Bangladeshi schools), Public Health Challenges / Wiley (2026, study on cultural silence and menstrual hygiene management in rural Bangladeshi schools), and peer-reviewed research on menstrual hygiene management in flood-affected and rural Bangladesh.*",
+      "bodyHeadings": [
+        {
+          "id": "sec-1",
+          "level": 2,
+          "text": "The Question Nobody Asks Out Loud",
+          "number": "01"
+        },
+        {
+          "id": "sec-2",
+          "level": 2,
+          "text": "\"Shorom-Lojja\": The Shame We Inherited, Not Chose",
+          "number": "02"
+        },
+        {
+          "id": "sec-3",
+          "level": 2,
+          "text": "The Textbook Chapter That Exists on Paper Only",
+          "number": "03"
+        },
+        {
+          "id": "sec-4",
+          "level": 2,
+          "text": "The Numbers Behind the Whisper",
+          "number": "04"
+        },
+        {
+          "id": "sec-5",
+          "level": 2,
+          "text": "What Silence Actually Costs",
+          "number": "05"
+        },
+        {
+          "id": "sec-6",
+          "level": 2,
+          "text": "\"Not a Girls' Issue\": The Case for Every Man in the Room",
+          "number": "06"
+        },
+        {
+          "id": "sec-7",
+          "level": 3,
+          "text": "For the Brother"
+        },
+        {
+          "id": "sec-8",
+          "level": 3,
+          "text": "For the Dad Raising a Daughter (or a Son)"
+        },
+        {
+          "id": "sec-9",
+          "level": 3,
+          "text": "For the Son Who Grew Up Watching His Mother Hide"
+        },
+        {
+          "id": "sec-10",
+          "level": 3,
+          "text": "For the Husband"
+        },
+        {
+          "id": "sec-11",
+          "level": 3,
+          "text": "For the Boyfriend and the Friend"
+        },
+        {
+          "id": "sec-12",
+          "level": 2,
+          "text": "What Changing the Story Actually Looks Like",
+          "number": "07"
+        },
+        {
+          "id": "sec-13",
+          "level": 2,
+          "text": "A Short, Honest To-Do List for the Men Reading This",
+          "number": "08"
+        },
+        {
+          "id": "sec-14",
+          "level": 2,
+          "text": "The Last Word",
+          "number": "09"
+        }
+      ],
+      "blockCount": 48,
+      "headingCount": 14,
+      "markdownSha256": "3be43439d4fe26e8322868363f856511154fbb681485f59bf9092958a4de4040"
+    },
+    {
+      "legacyId": "post-tabs",
+      "slug": "free-tabs-for-ssc-toppers",
+      "dispatchNumber": "02",
+      "contentKind": "essay",
+      "categorySlug": "policy",
+      "tagLabel": "Technology & Policy",
+      "visualMode": "illustration",
+      "title": "Free Tabs for SSC Toppers: A Good Idea Bangladesh Has Failed to Execute Before — Will 2026 Be Different?",
+      "shortTitle": "Free Tabs for SSC Toppers",
+      "coverLines": [
+        "FREE TABS FOR",
+        "SSC TOPPERS"
+      ],
+      "coverAccentLine": "SSC TOPPERS",
+      "subtitle": "A look at the newly announced device giveaway for SSC 2026's GPA-5 achievers, read against the country's track record with the Doel laptop and its unresolved e-waste crisis.",
+      "excerpt": "A look at the newly announced device giveaway for SSC 2026's GPA-5 achievers, read against the country's track record with the Doel laptop and its unresolved e-waste crisis.",
+      "publishedAt": "2026-09-09T00:00:00.000Z",
+      "asOfNote": "Reporting as of September 3, 2026",
+      "readTimeMinutes": 6,
+      "featured": false,
+      "sensitivityNote": null,
+      "heroMediaKey": null,
+      "illustrationMediaKey": "legacy/tabs-exploded.webp",
+      "insetMediaKey": null,
+      "insetMeta": null,
+      "stats": [
+        {
+          "value": "116,676",
+          "label": "SSC 2026 GPA-5",
+          "detail": "Down from 139,032 in 2025",
+          "barPct": 78,
+          "tone": "indigo"
+        },
+        {
+          "value": "3M t",
+          "label": "Annual e-waste",
+          "detail": "Growing roughly ~20% every year",
+          "barPct": 92,
+          "tone": "rust"
+        },
+        {
+          "value": "<10%",
+          "label": "Formally recycled",
+          "detail": "0 of 15 surveyed entities collecting end-of-life hardware",
+          "barPct": 10,
+          "tone": "verdigris"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Business Standard, Jagonews24 & The Daily Star",
+          "note": "SSC 2026 announcement & results coverage"
+        },
+        {
+          "label": "IEOM Society & ScienceDirect",
+          "note": "Doel laptop lifecycle & e-waste generation studies"
+        },
+        {
+          "label": "VOICE / APC (2026)",
+          "note": "Formal e-waste recycling & collection assessment"
+        },
+        {
+          "label": "Hazardous Waste (E-Waste) Management Rules 2021",
+          "note": "Department of Environment regulatory framework"
+        },
+        {
+          "label": "HP & Hardware Baseline Guidance (2026)",
+          "note": "Usable RAM/SSD benchmarks"
+        }
+      ],
+      "searchKeywords": "ssc tablets laptops doel e-waste recycling hardware policy kuet walton gpa-5 bangladesh technology procurement",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "id": "blk-1",
+          "level": 2,
+          "text": "What was actually announced",
+          "anchor": "sec-1"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-2",
+          "text": "On September 1, 2026, Education Minister ANM Ehsanul Haque Milon told a University Day audience at Khulna University of Engineering & Technology that the government would give tablets to the roughly 116,000 students who scored GPA-5 in this year's SSC and equivalent exams, framing it as recognition for meritorious students and a push toward tech-enabled learning. Within hours, on his verified Facebook page the same night, the minister revised the plan: laptops, not tablets, and only for students who hit a \"Golden GPA-5\" — at least 80 marks in every single subject — a narrower group whose exact size the education boards haven't disclosed."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-3",
+          "text": "That reversal, inside a single evening, is worth sitting with. It means the device, the eligibility bar, the recipient count, the brand, the specifications, the procurement method and the budget were all still unsettled at the moment the announcement made headlines. Nothing about a tender, a supplier, or a per-unit cost has been made public as of this writing."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-4",
+          "text": "This year's SSC results also came in weaker than usual: the pass rate fell to 62.25% from roughly 68% the year before, and GPA-5 holders dropped from 139,032 in 2025 to 116,676 in 2026, per Business Standard's coverage of the results. Some context worth keeping in view as the country debates spending public money on a hardware giveaway."
+        },
+        {
+          "type": "heading",
+          "id": "blk-5",
+          "level": 2,
+          "text": "Bangladesh has run this experiment before — and it didn't go well",
+          "anchor": "sec-2"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-6",
+          "text": "The most direct precedent isn't a giveaway to SSC toppers specifically — no earlier scheme of that exact shape appears to be on record — but Bangladesh's broader history of state-driven, budget device programs offers a clear warning."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-7",
+          "text": "The Doel laptop project, launched by Telephone Shilpa Sangstha (TSS) in 2011, was the government's flagship attempt to build an affordable, locally assembled computer and get it into schools, post offices, and the army. It collapsed. Academic case studies of the project found that its two main technical/investment partners abandoned the venture within about a year of launch, that by 2013 barely two-thirds of the laptops assembled had actually been sold, and that a large share of the buyers were the Ministry of Education itself. A university-published market study found that 83% of users who responded to surveys reported battery problems, alongside recurring complaints about Wi-Fi, webcams, RAM and screen resolution. The Daily Star later reported that the education ministry, the postal department and the army — the project's three big institutional buyers — all lodged complaints about build quality. Manufacturing was effectively wound down by 2016, and in 2026 the state minister for ICT was still on record asking for an inquiry into who should be held accountable for the project's failure, according to Bangla tech outlet Jagonews24."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-8",
+          "text": "Separately, the government has repeatedly turned to domestic manufacturer Walton for large device procurements — 25,125 laptops for an ICT Division project, and a roughly Tk447 crore contract for 395,000 tablets for the 2021 digital census, among others. These were competitively tendered public purchases rather than free giveaways to students, and there's no comparable independent quality audit of them on the public record the way there is for Doel. But they establish that \"buy Bangladeshi, buy cheap, buy at scale for a state program\" is a familiar procurement instinct here — one that hasn't always been paired with a public accounting of how the devices performed once delivered."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-9",
+          "text": "None of this means the 2026 device giveaway is destined to repeat Doel's fate. It means the country has direct, documented experience with exactly this failure mode, and that experience is the reasonable baseline against which to judge a new, still-unspecified program."
+        },
+        {
+          "type": "heading",
+          "id": "blk-10",
+          "level": 2,
+          "text": "The part nobody's talking about yet: what happens to these devices in three years",
+          "anchor": "sec-3"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-11",
+          "text": "This is where the \"e-waste\" question stops being rhetorical. Bangladesh already has a serious, well-documented e-waste problem, and the enforcement mechanism meant to manage it is widely reported as barely functioning."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-12",
+          "text": "A few figures worth knowing, drawn from recent research and a 2026 field assessment:"
+        },
+        {
+          "type": "list",
+          "id": "blk-13",
+          "style": "bullet",
+          "items": [
+            "Bangladesh generates an estimated 3 million tonnes of e-waste annually, and academic reviews describe the sector as growing roughly 20% a year.",
+            "Less than 10% of that e-waste is formally recycled, according to a 2026 assessment by the digital-rights group VOICE (Voices for Interactive Choice and Empowerment), conducted with the Association for Progressive Communications.",
+            "The same VOICE assessment found that of 15 surveyed entities, none were actually collecting end-of-life products as required.",
+            "Bangladesh loses an estimated US$200–221 million a year in recoverable material value — gold, copper, and other components — because so little e-waste is properly processed, per that report.",
+            "The country does have a legal framework: the Hazardous Waste (E-Waste) Management Rules, 2021, issued under the Bangladesh Environmental Protection Act, 1995, which sets escalating collection targets for manufacturers and importers and carries penalties of up to two years' imprisonment or a Tk200,000 fine for violations. But researchers reviewing its rollout have consistently found a wide gap between what the rules require on paper and what happens on the ground."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-14",
+          "text": "Put those two facts side by side. A government that already has trouble getting the industry to take back and safely process ordinary consumer electronics is about to inject well over 100,000 new devices — tablets or laptops, whichever it settles on — into households across the country, with no public statement yet about warranty length, repair support, or what happens to the unit once it dies. A cheaply sourced device with a two- or three-year real-world lifespan, multiplied across six-figure recipient numbers, is not a hypothetical addition to that waste stream — it's an entirely foreseeable one, and foreseeable is exactly the point at which planning is supposed to happen, not after the fact."
+        },
+        {
+          "type": "heading",
+          "id": "blk-15",
+          "level": 2,
+          "text": "Will the hardware actually be usable — or a repeat of the spec sheet that sank Doel?",
+          "anchor": "sec-4"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-16",
+          "text": "There's a second, more basic question sitting underneath all the procurement and e-waste concerns above: even if a device does ship on time, will it be fast enough to actually be worth using?"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-17",
+          "text": "This isn't a hypothetical worry. Doel's own published spec sheets from 2011 are on record, and they're instructive. The entry \"Primary\" model — the one the education ministry itself bought in bulk — ran on a VIA 8650 processor clocked at 800MHz, paired with just 512MB of RAM and 16GB of flash storage in place of a hard drive. The step-up \"Basic\" model wasn't much better: an Intel Atom N455 at 1.66GHz, 1GB of RAM, and a 250GB HDD. Atom-class netbook chips like these were built for basic web browsing at launch and were already considered sluggish for everyday multitasking within a couple of years — a machine like that trying to run a modern browser with a dozen tabs, a video call, and a word processor open at once today would grind to a crawl. That's the real-world version of the \"unusable, painful to use\" scenario worth naming plainly: a free laptop that's too slow to actually do coursework, research, or exam prep on is not meaningfully different from no laptop at all — arguably worse, since it creates the appearance that the digital-divide problem has been solved when it hasn't."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-18",
+          "text": "So what does \"usable\" actually mean by 2026 standards, and how does that compare to a low-spec device like Core 2 Duo-class processors, 4GB of RAM, and mechanical hard drives — the tier this kind of budget program has tended to land on historically?"
+        },
+        {
+          "type": "list",
+          "id": "blk-19",
+          "style": "bullet",
+          "items": [
+            "**Processor:** Old dual-core chips from the Core 2 Duo era are more than a decade and a half old, lack modern power-efficiency and security features, and are no longer considered adequate for a current OS plus a browser doing real work. Even an entry-level 2026 laptop is expected to ship with a current-generation quad-core-or-better mobile chip.",
+            "**RAM:** Microsoft's official floor for Windows 11 is 4GB, but hardware guides and Microsoft's own engineers describe that as barely enough to boot, with 8GB as the practical minimum for smooth everyday use and 16GB increasingly treated as the sensible baseline for a machine expected to last several years, per HP's 2026 buying guidance and independent hardware coverage. A 4GB machine handed to a student today would struggle from day one, not just after a few years of wear.",
+            "**Storage:** A mechanical hard drive — 512GB or otherwise — is now considered the single biggest bottleneck in an otherwise decent machine; SSD storage is the baseline expectation on any laptop sold as new in 2026, because it affects boot time, app responsiveness and overall feel far more than capacity does."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-20",
+          "text": "None of this requires an expensive machine. Genuinely usable, SSD-based, 8GB-RAM laptops exist at prices well within the range Doel itself charged for its worst-performing models in 2011 taka-adjusted terms. The risk isn't that a decent laptop is unaffordable — it's that \"cheap\" and \"outdated\" quietly get treated as the same purchasing decision, the way they were with Doel's bottom-tier models. That's exactly why the specifications need to be published before delivery, not discovered by students unboxing their prize: a processor and RAM figure on a tender document is a two-line disclosure, and it's the single fastest way to tell whether this program is a genuine tool or a repeat of a machine nobody could actually use."
+        },
+        {
+          "type": "heading",
+          "id": "blk-21",
+          "level": 2,
+          "text": "The fair case for the program",
+          "anchor": "sec-5"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-22",
+          "text": "It's worth stating plainly: the underlying idea isn't unreasonable, and dismissing it outright would be its own kind of unfairness. Rewarding academic merit is a normal thing for an education system to do, and putting a computer in the hands of a strong student from a low-income household can be a genuine, life-changing form of access — to research, to university applications, to the \"AI era\" skills the government has been publicly emphasizing since Prime Minister Tarique Rahman's inaugural address in February. A tablet or laptop is also a more modern, arguably more useful prize than the medals, certificates or cash stipends such programs have traditionally used. None of the concerns above are an argument against helping meritorious students. They're an argument for doing it with a plan."
+        },
+        {
+          "type": "heading",
+          "id": "blk-23",
+          "level": 2,
+          "text": "What \"doing it with a plan\" would actually require",
+          "anchor": "sec-6"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-24",
+          "text": "Before public money is committed, there's a fairly short list of things a transparent version of this program would need to disclose — and that journalists, opposition lawmakers, and civil-society watchdogs like Transparency International Bangladesh would be well within their normal, legitimate role to keep asking about:"
+        },
+        {
+          "type": "list",
+          "id": "blk-25",
+          "style": "bullet",
+          "items": [
+            "Procurement method — open competitive tender or single-source purchase, and from which supplier(s)",
+            "Published technical specifications — not just \"tablet\" or \"laptop,\" but the processor, RAM, storage type (SSD vs HDD) and build-quality standard being paid for, benchmarked against what a 2026 machine needs to actually run smoothly rather than merely boot",
+            "Total budget and per-unit cost, so the public can judge value for money against comparable commercial devices",
+            "Warranty and after-sales support terms, including who repairs a broken unit and for how long",
+            "A stated device lifespan and a genuine end-of-life plan — ideally a manufacturer or government take-back commitment consistent with the 2021 e-waste rules, not a vague aspiration",
+            "An independent quality audit at delivery, given that the last comparable domestic hardware push required a still-unresolved government inquiry into what went wrong"
+          ]
+        },
+        {
+          "type": "heading",
+          "id": "blk-26",
+          "level": 2,
+          "text": "The bottom line",
+          "anchor": "sec-7"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-27",
+          "text": "Bangladesh doesn't have to choose between rewarding its top students and avoiding another Doel. The choice the government actually faces is narrower and more boring: publish the specifications, publish the cost, and say — before the devices ship — what happens to them when they stop working. That's not a high bar, and it's also not one the country has consistently cleared before. Given that history, expecting the details up front isn't cynicism about this specific announcement. It's the ordinary due diligence a taxpayer-funded program of this size should get regardless of which party is in office."
+        },
+        {
+          "type": "callout",
+          "id": "blk-28",
+          "tone": "source",
+          "text": "Sources: The Business Standard, Jagonews24, The Daily Star, an IEOM Society-published study and an Academia.edu-hosted paper on the Doel laptop project, archived Doel spec sheets from 2011 (StarTech.com.bd, Hasibul.info, and contemporaneous Bangladeshi tech blogs), ScienceDirect reviews of Bangladesh's e-waste policy, a 2026 VOICE/Association for Progressive Communications assessment reported by IndexBox, and 2026 hardware-standard guidance from HP and independent Windows 11 hardware coverage. This piece reflects publicly reported facts available as of September 3, 2026; procurement details for the SSC 2026 device program had not been published at time of writing and may change."
+        }
+      ],
+      "bodyMarkdown": "## What was actually announced\n\nOn September 1, 2026, Education Minister ANM Ehsanul Haque Milon told a University Day audience at Khulna University of Engineering & Technology that the government would give tablets to the roughly 116,000 students who scored GPA-5 in this year's SSC and equivalent exams, framing it as recognition for meritorious students and a push toward tech-enabled learning. Within hours, on his verified Facebook page the same night, the minister revised the plan: laptops, not tablets, and only for students who hit a \"Golden GPA-5\" — at least 80 marks in every single subject — a narrower group whose exact size the education boards haven't disclosed.\n\nThat reversal, inside a single evening, is worth sitting with. It means the device, the eligibility bar, the recipient count, the brand, the specifications, the procurement method and the budget were all still unsettled at the moment the announcement made headlines. Nothing about a tender, a supplier, or a per-unit cost has been made public as of this writing.\n\nThis year's SSC results also came in weaker than usual: the pass rate fell to 62.25% from roughly 68% the year before, and GPA-5 holders dropped from 139,032 in 2025 to 116,676 in 2026, per Business Standard's coverage of the results. Some context worth keeping in view as the country debates spending public money on a hardware giveaway.\n\n## Bangladesh has run this experiment before — and it didn't go well\n\nThe most direct precedent isn't a giveaway to SSC toppers specifically — no earlier scheme of that exact shape appears to be on record — but Bangladesh's broader history of state-driven, budget device programs offers a clear warning.\n\nThe Doel laptop project, launched by Telephone Shilpa Sangstha (TSS) in 2011, was the government's flagship attempt to build an affordable, locally assembled computer and get it into schools, post offices, and the army. It collapsed. Academic case studies of the project found that its two main technical/investment partners abandoned the venture within about a year of launch, that by 2013 barely two-thirds of the laptops assembled had actually been sold, and that a large share of the buyers were the Ministry of Education itself. A university-published market study found that 83% of users who responded to surveys reported battery problems, alongside recurring complaints about Wi-Fi, webcams, RAM and screen resolution. The Daily Star later reported that the education ministry, the postal department and the army — the project's three big institutional buyers — all lodged complaints about build quality. Manufacturing was effectively wound down by 2016, and in 2026 the state minister for ICT was still on record asking for an inquiry into who should be held accountable for the project's failure, according to Bangla tech outlet Jagonews24.\n\nSeparately, the government has repeatedly turned to domestic manufacturer Walton for large device procurements — 25,125 laptops for an ICT Division project, and a roughly Tk447 crore contract for 395,000 tablets for the 2021 digital census, among others. These were competitively tendered public purchases rather than free giveaways to students, and there's no comparable independent quality audit of them on the public record the way there is for Doel. But they establish that \"buy Bangladeshi, buy cheap, buy at scale for a state program\" is a familiar procurement instinct here — one that hasn't always been paired with a public accounting of how the devices performed once delivered.\n\nNone of this means the 2026 device giveaway is destined to repeat Doel's fate. It means the country has direct, documented experience with exactly this failure mode, and that experience is the reasonable baseline against which to judge a new, still-unspecified program.\n\n## The part nobody's talking about yet: what happens to these devices in three years\n\nThis is where the \"e-waste\" question stops being rhetorical. Bangladesh already has a serious, well-documented e-waste problem, and the enforcement mechanism meant to manage it is widely reported as barely functioning.\n\nA few figures worth knowing, drawn from recent research and a 2026 field assessment:\n\n- Bangladesh generates an estimated 3 million tonnes of e-waste annually, and academic reviews describe the sector as growing roughly 20% a year.\n- Less than 10% of that e-waste is formally recycled, according to a 2026 assessment by the digital-rights group VOICE (Voices for Interactive Choice and Empowerment), conducted with the Association for Progressive Communications.\n- The same VOICE assessment found that of 15 surveyed entities, none were actually collecting end-of-life products as required.\n- Bangladesh loses an estimated US$200–221 million a year in recoverable material value — gold, copper, and other components — because so little e-waste is properly processed, per that report.\n- The country does have a legal framework: the Hazardous Waste (E-Waste) Management Rules, 2021, issued under the Bangladesh Environmental Protection Act, 1995, which sets escalating collection targets for manufacturers and importers and carries penalties of up to two years' imprisonment or a Tk200,000 fine for violations. But researchers reviewing its rollout have consistently found a wide gap between what the rules require on paper and what happens on the ground.\n\nPut those two facts side by side. A government that already has trouble getting the industry to take back and safely process ordinary consumer electronics is about to inject well over 100,000 new devices — tablets or laptops, whichever it settles on — into households across the country, with no public statement yet about warranty length, repair support, or what happens to the unit once it dies. A cheaply sourced device with a two- or three-year real-world lifespan, multiplied across six-figure recipient numbers, is not a hypothetical addition to that waste stream — it's an entirely foreseeable one, and foreseeable is exactly the point at which planning is supposed to happen, not after the fact.\n\n## Will the hardware actually be usable — or a repeat of the spec sheet that sank Doel?\n\nThere's a second, more basic question sitting underneath all the procurement and e-waste concerns above: even if a device does ship on time, will it be fast enough to actually be worth using?\n\nThis isn't a hypothetical worry. Doel's own published spec sheets from 2011 are on record, and they're instructive. The entry \"Primary\" model — the one the education ministry itself bought in bulk — ran on a VIA 8650 processor clocked at 800MHz, paired with just 512MB of RAM and 16GB of flash storage in place of a hard drive. The step-up \"Basic\" model wasn't much better: an Intel Atom N455 at 1.66GHz, 1GB of RAM, and a 250GB HDD. Atom-class netbook chips like these were built for basic web browsing at launch and were already considered sluggish for everyday multitasking within a couple of years — a machine like that trying to run a modern browser with a dozen tabs, a video call, and a word processor open at once today would grind to a crawl. That's the real-world version of the \"unusable, painful to use\" scenario worth naming plainly: a free laptop that's too slow to actually do coursework, research, or exam prep on is not meaningfully different from no laptop at all — arguably worse, since it creates the appearance that the digital-divide problem has been solved when it hasn't.\n\nSo what does \"usable\" actually mean by 2026 standards, and how does that compare to a low-spec device like Core 2 Duo-class processors, 4GB of RAM, and mechanical hard drives — the tier this kind of budget program has tended to land on historically?\n\n- **Processor:** Old dual-core chips from the Core 2 Duo era are more than a decade and a half old, lack modern power-efficiency and security features, and are no longer considered adequate for a current OS plus a browser doing real work. Even an entry-level 2026 laptop is expected to ship with a current-generation quad-core-or-better mobile chip.\n- **RAM:** Microsoft's official floor for Windows 11 is 4GB, but hardware guides and Microsoft's own engineers describe that as barely enough to boot, with 8GB as the practical minimum for smooth everyday use and 16GB increasingly treated as the sensible baseline for a machine expected to last several years, per HP's 2026 buying guidance and independent hardware coverage. A 4GB machine handed to a student today would struggle from day one, not just after a few years of wear.\n- **Storage:** A mechanical hard drive — 512GB or otherwise — is now considered the single biggest bottleneck in an otherwise decent machine; SSD storage is the baseline expectation on any laptop sold as new in 2026, because it affects boot time, app responsiveness and overall feel far more than capacity does.\n\nNone of this requires an expensive machine. Genuinely usable, SSD-based, 8GB-RAM laptops exist at prices well within the range Doel itself charged for its worst-performing models in 2011 taka-adjusted terms. The risk isn't that a decent laptop is unaffordable — it's that \"cheap\" and \"outdated\" quietly get treated as the same purchasing decision, the way they were with Doel's bottom-tier models. That's exactly why the specifications need to be published before delivery, not discovered by students unboxing their prize: a processor and RAM figure on a tender document is a two-line disclosure, and it's the single fastest way to tell whether this program is a genuine tool or a repeat of a machine nobody could actually use.\n\n## The fair case for the program\n\nIt's worth stating plainly: the underlying idea isn't unreasonable, and dismissing it outright would be its own kind of unfairness. Rewarding academic merit is a normal thing for an education system to do, and putting a computer in the hands of a strong student from a low-income household can be a genuine, life-changing form of access — to research, to university applications, to the \"AI era\" skills the government has been publicly emphasizing since Prime Minister Tarique Rahman's inaugural address in February. A tablet or laptop is also a more modern, arguably more useful prize than the medals, certificates or cash stipends such programs have traditionally used. None of the concerns above are an argument against helping meritorious students. They're an argument for doing it with a plan.\n\n## What \"doing it with a plan\" would actually require\n\nBefore public money is committed, there's a fairly short list of things a transparent version of this program would need to disclose — and that journalists, opposition lawmakers, and civil-society watchdogs like Transparency International Bangladesh would be well within their normal, legitimate role to keep asking about:\n\n- Procurement method — open competitive tender or single-source purchase, and from which supplier(s)\n- Published technical specifications — not just \"tablet\" or \"laptop,\" but the processor, RAM, storage type (SSD vs HDD) and build-quality standard being paid for, benchmarked against what a 2026 machine needs to actually run smoothly rather than merely boot\n- Total budget and per-unit cost, so the public can judge value for money against comparable commercial devices\n- Warranty and after-sales support terms, including who repairs a broken unit and for how long\n- A stated device lifespan and a genuine end-of-life plan — ideally a manufacturer or government take-back commitment consistent with the 2021 e-waste rules, not a vague aspiration\n- An independent quality audit at delivery, given that the last comparable domestic hardware push required a still-unresolved government inquiry into what went wrong\n\n## The bottom line\n\nBangladesh doesn't have to choose between rewarding its top students and avoiding another Doel. The choice the government actually faces is narrower and more boring: publish the specifications, publish the cost, and say — before the devices ship — what happens to them when they stop working. That's not a high bar, and it's also not one the country has consistently cleared before. Given that history, expecting the details up front isn't cynicism about this specific announcement. It's the ordinary due diligence a taxpayer-funded program of this size should get regardless of which party is in office.\n\n*Sources: The Business Standard, Jagonews24, The Daily Star, an IEOM Society-published study and an Academia.edu-hosted paper on the Doel laptop project, archived Doel spec sheets from 2011 (StarTech.com.bd, Hasibul.info, and contemporaneous Bangladeshi tech blogs), ScienceDirect reviews of Bangladesh's e-waste policy, a 2026 VOICE/Association for Progressive Communications assessment reported by IndexBox, and 2026 hardware-standard guidance from HP and independent Windows 11 hardware coverage. This piece reflects publicly reported facts available as of September 3, 2026; procurement details for the SSC 2026 device program had not been published at time of writing and may change.*",
+      "bodyHeadings": [
+        {
+          "id": "sec-1",
+          "level": 2,
+          "text": "What was actually announced",
+          "number": "01"
+        },
+        {
+          "id": "sec-2",
+          "level": 2,
+          "text": "Bangladesh has run this experiment before — and it didn't go well",
+          "number": "02"
+        },
+        {
+          "id": "sec-3",
+          "level": 2,
+          "text": "The part nobody's talking about yet: what happens to these devices in three years",
+          "number": "03"
+        },
+        {
+          "id": "sec-4",
+          "level": 2,
+          "text": "Will the hardware actually be usable — or a repeat of the spec sheet that sank Doel?",
+          "number": "04"
+        },
+        {
+          "id": "sec-5",
+          "level": 2,
+          "text": "The fair case for the program",
+          "number": "05"
+        },
+        {
+          "id": "sec-6",
+          "level": 2,
+          "text": "What \"doing it with a plan\" would actually require",
+          "number": "06"
+        },
+        {
+          "id": "sec-7",
+          "level": 2,
+          "text": "The bottom line",
+          "number": "07"
+        }
+      ],
+      "blockCount": 28,
+      "headingCount": 7,
+      "markdownSha256": "a9d52ef637bdb230f6b01fabc54c1b5abd76117a3f2261d05605708ed2bfd654"
+    },
+    {
+      "legacyId": "post-collapse",
+      "slug": "the-silent-collapse",
+      "dispatchNumber": "01",
+      "contentKind": "essay",
+      "categorySlug": "education",
+      "tagLabel": "Education & Reform",
+      "visualMode": "photo",
+      "title": "The Silent Collapse",
+      "shortTitle": "The Silent Collapse",
+      "coverLines": [
+        "THE SILENT",
+        "COLLAPSE"
+      ],
+      "coverAccentLine": "THE SILENT",
+      "subtitle": "How the HSC Exam Debacle Exposed the Broken Foundation of Bangladesh’s Education System",
+      "excerpt": "For decades, we comforted ourselves with the illusion that rising pass rates and GPA-5 totals meant our youth were marching toward a brighter future. The 2025 HSC results shattered that illusion.",
+      "publishedAt": "2026-07-09T00:00:00.000Z",
+      "asOfNote": null,
+      "readTimeMinutes": 9,
+      "featured": false,
+      "sensitivityNote": null,
+      "heroMediaKey": "legacy/exam-hall.webp",
+      "illustrationMediaKey": null,
+      "insetMediaKey": "legacy/exam-papers.webp",
+      "insetMeta": {
+        "statValue": "58.83%",
+        "statLabel": "2025 HSC National Pass Rate",
+        "statDetail": "Down sharply from ~75%–80% in prior years — lowest in 21 years",
+        "sparklinePoints": [
+          80,
+          78,
+          79,
+          75,
+          76,
+          70,
+          65,
+          58.83
+        ]
+      },
+      "stats": [
+        {
+          "value": "58.83%",
+          "label": "2025 HSC pass rate",
+          "detail": "Lowest in 21 years (41.17% failed)",
+          "barPct": 59,
+          "tone": "rust"
+        },
+        {
+          "value": "63,219",
+          "label": "GPA-5 achievers",
+          "detail": "Down from ~131,376 in 2024 general boards",
+          "barPct": 48,
+          "tone": "indigo"
+        },
+        {
+          "value": "202",
+          "label": "Zero-pass colleges",
+          "detail": "More than triple the 65 recorded previously",
+          "barPct": 74,
+          "tone": "amber"
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Education Boards (HSC 2025 Results)",
+          "note": "Pass rate, GPA-5, 100%-pass & zero-pass colleges"
+        },
+        {
+          "label": "Holy Cross College Statement",
+          "note": "Sr. Shikha Laetitia Gomes quote on 21-year low"
+        },
+        {
+          "label": "UNESCO Education Budget Benchmark",
+          "note": "4%–6% recommended GDP allocation vs ~1.8% allocated / 1.3% spent"
+        }
+      ],
+      "searchKeywords": "hsc 2025 exam collapse education reform pass rate 58.83 gpa-5 coaching centers unesco budget ict english bangladesh colleges",
+      "bodyBlocks": [
+        {
+          "type": "paragraph",
+          "id": "blk-1",
+          "text": "For decades, we have comforted ourselves with the illusion that a rising pass rate and an explosion of GPA-5 achievements in our public examinations meant our youth were marching toward a brighter, more competitive future. That illusion has shattered."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-2",
+          "text": "The publication of the 2025 Higher Secondary Certificate (HSC) and equivalent exam results sent shockwaves across Bangladesh. It wasn't just a poor showing; it was an absolute debacle—the lowest pass rate in 21 years. Over half a million young minds walked away from this crucial milestone having failed, leaving families despondent, educators scrambling, and the entire nation facing an uncomfortable truth: our education system is in a state of quiet, systemic collapse."
+        },
+        {
+          "type": "heading",
+          "id": "blk-3",
+          "level": 2,
+          "text": "The Anatomy of a Debacle: 2025 by the Numbers",
+          "anchor": "sec-1"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-4",
+          "text": "To understand how deep this wound runs, we have to look past the political rhetoric and examine the stark data of the latest results. The drop-off from previous years isn't just a minor statistical fluctuation—it is a vertical cliff."
+        },
+        {
+          "type": "table",
+          "id": "blk-5",
+          "headers": [
+            "Metric",
+            "2024 / Previous Years",
+            "2025 Results",
+            "The Reality Shift"
+          ],
+          "rows": [
+            [
+              "National Pass Rate",
+              "~75% - 80% (varies)",
+              "58.83%",
+              "Lowest in 21 years; 41.17% of candidates failed."
+            ],
+            [
+              "GPA-5 Achievers",
+              "~131,376 (2024 general)",
+              "63,219",
+              "A reduction of 68,157 top-tier scores compared with the 2024 general-board figure."
+            ],
+            [
+              "100% Pass Institutions",
+              "1,388",
+              "345",
+              "A massive drop in high-performing colleges."
+            ],
+            [
+              "Zero Pass Institutions",
+              "65",
+              "202",
+              "More than triple the number of schools where not a single student passed."
+            ]
+          ],
+          "highlightColumn": 2
+        },
+        {
+          "type": "quote",
+          "id": "blk-6",
+          "text": "\"This is the worst result in 21 years. It is frightening for our future. We need to discuss why this is happening.\"",
+          "attribution": "— Sr. Shikha Laetitia Gomes, Principal of Holy Cross College"
+        },
+        {
+          "type": "heading",
+          "id": "blk-7",
+          "level": 2,
+          "text": "Why Did the System Fail the Class of 2025?",
+          "anchor": "sec-2"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-8",
+          "text": "This catastrophic drop didn't happen in a vacuum. It is the cumulative fallout of years of policy instability, natural disasters, and structural failures that the system simply refused to adapt to."
+        },
+        {
+          "type": "heading",
+          "id": "blk-9",
+          "level": 3,
+          "text": "1. The English and ICT \"Gatekeeper\" Trap",
+          "anchor": "sec-3"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-10",
+          "text": "An analysis of the failures reveals that the massive drop-off was heavily driven by disastrous performances in two core subjects: English and Information and Communication Technology (ICT)."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-11",
+          "text": "For years, the curriculum has forced students to memorize grammar structures and outdated ICT definitions rather than teaching them how to write practically or understand technology. When examiners stopped using highly predictable questions or evaluation standards shifted slightly closer to actual merit, the fragile deck of cards collapsed. Students who could comfortably memorize a guide-book paragraph were left entirely unable to write an original sentence."
+        },
+        {
+          "type": "heading",
+          "id": "blk-12",
+          "level": 3,
+          "text": "2. The Unaddressed COVID-19 Hangover",
+          "anchor": "sec-4"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-13",
+          "text": "We love to pretend that the pandemic is ancient history, but for the 18-to-20-year-olds taking the HSC today, it was the defining disruption of their educational foundation."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-14",
+          "text": "During crucial early-development years, these students lost nearly two years of classroom continuity. Online classes were a luxury enjoyed by a tiny, urban elite; the rest of the country received practically no real learning. The \"learning gap\" was never repaired. Instead of implementing robust remedial learning programs, the state simply pushed these students through the system, expecting them to magically sit for standard, rigorous board exams."
+        },
+        {
+          "type": "heading",
+          "id": "blk-15",
+          "level": 3,
+          "text": "3. Absolute Chaos and Exam Disruptions",
+          "anchor": "sec-5"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-16",
+          "text": "The academic life of an HSC candidate in Bangladesh over the last year has been defined by anxiety. From severe natural disasters—such as the massive monsoon floods that forced the sudden suspension of exams in Chattogram—to political instability, the environment has been anything but conducive to academic focus."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-17",
+          "text": "Students have had to march through knee-deep water to reach exam halls, wait out delayed schedules, and deal with intense social stress. The psychological toll of preparing under such volatile conditions is immeasurable, directly resulting in cognitive exhaustion and exam-room failures."
+        },
+        {
+          "type": "heading",
+          "id": "blk-18",
+          "level": 2,
+          "text": "The Deeper, Structural Rot",
+          "anchor": "sec-6"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-19",
+          "text": "To blame the HSC debacle solely on \"one bad year\" or \"tough questions\" is a cop-out. The HSC results are merely a symptom; the disease is the systematic decay of the entire Bangladeshi educational framework."
+        },
+        {
+          "type": "heading",
+          "id": "blk-20",
+          "level": 3,
+          "text": "The Tyranny of Rote Learning and the \"Coaching Class\" Complex",
+          "anchor": "sec-7"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-21",
+          "text": "We have created an education system that values certificates over competence, and grades over actual learning. From primary school to college, students are trained to be mimicry machines."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-22",
+          "text": "**The Cycle:** Wake up at 6:00 AM → attend college (where little actual teaching happens) → run to private tutors → spend evenings at coaching centers → memorize guidebooks late into the night."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-23",
+          "text": "**The Result:** The moment these \"GPA-5\" students step into a university exam hall, the illusion fades. Up to 91.5% of students fail university admission tests despite high secondary GPAs. When they enter the workforce, employers complain that university graduates cannot write a basic corporate email or structure a simple analytical report."
+        },
+        {
+          "type": "heading",
+          "id": "blk-24",
+          "level": 3,
+          "text": "The Grand Urban-Rural Chasm",
+          "anchor": "sec-8"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-25",
+          "text": "If you reside in a posh neighborhood in Dhaka, you have access to high-speed internet, experienced teachers, and air-conditioned coaching centers. If you are a student in rural Feni, Noakhali, or Barishal, you are likely studying in a school that suffers from daily power outages, lacks basic internet facilities, and has a severe shortage of trained subject teachers."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-26",
+          "text": "Yet, the government tests both students on the exact same exam script. The \"lowest pass rate in 21 years\" is heavily weighted by the absolute abandonment of rural schools, where pass rates in some colleges hit an absolute zero."
+        },
+        {
+          "type": "heading",
+          "id": "blk-27",
+          "level": 3,
+          "text": "Severe Financial Starvation",
+          "anchor": "sec-9"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-28",
+          "text": "While UNESCO recommends that developing nations allocate 4% to 6% of their GDP to education, Bangladesh routinely allocates a meager 1.8%. Worse, due to budget cuts and bureaucratic implementation failures, the actual expenditure often drops to a humiliating 1.3%."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-29",
+          "text": "To make matters worse, 80% to 90% of this budget goes directly to administrative salaries. There is practically nothing left over to modernize classrooms, purchase technology, build digital infrastructure, or offer competitive salaries to attract brilliant, qualified minds into the teaching profession."
+        },
+        {
+          "type": "heading",
+          "id": "blk-30",
+          "level": 2,
+          "text": "How to Save Our Future: A Plan for Radical Reform",
+          "anchor": "sec-10"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-31",
+          "text": "If we do not act immediately, we will produce a generation of degree-holders who are functionally unemployed, unable to compete in an AI-driven global economy. Saving our education system requires moving past cosmetic band-aids. We need structural surgery:"
+        },
+        {
+          "type": "heading",
+          "id": "blk-32",
+          "level": 3,
+          "text": "1. Ban Guidebooks and Dismantle the Coaching Industry",
+          "anchor": "sec-11"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-33",
+          "text": "We must completely outlaw the commercial publication of exam-shortcut guidebooks. Textbooks must be redesigned to be interactive, comprehensive, and connected to real-life applications. Classrooms must become the primary source of education again, breaking the economic stranglehold that predatory coaching centers have on middle-class families."
+        },
+        {
+          "type": "heading",
+          "id": "blk-34",
+          "level": 3,
+          "text": "2. Shift Focus from Final Exams to Continuous Assessment",
+          "anchor": "sec-12"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-35",
+          "text": "Relying on a single, high-stakes 3-hour exam to determine a student’s entire life path is archaic and cruel. We must transition to a continuous assessment model. Projects, presentations, critical writing, and consistent class performance should carry equal weight, teaching students how to think rather than what to memorize."
+        },
+        {
+          "type": "heading",
+          "id": "blk-36",
+          "level": 3,
+          "text": "3. Elevate the Teacher’s Status and Training",
+          "anchor": "sec-13"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-37",
+          "text": "A curriculum is only as good as the person delivering it. We must depoliticize school management committees and establish an independent, permanent Education Commission. Teachers must receive rigorous, continuous training. Most importantly, teaching must be made a financially rewarding career path to attract top-tier university graduates."
+        },
+        {
+          "type": "heading",
+          "id": "blk-38",
+          "level": 3,
+          "text": "4. Realignment of the Academic Calendar",
+          "anchor": "sec-14"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-39",
+          "text": "Our current academic schedule is plagued by wasted \"dead time\" caused by administrative delays, overlapping exam sessions, and sudden political or climate disruptions. Restructuring the academic calendar to run on a tight, predictable schedule can reclaim up to a year of lost time for our youth, reducing national stress and boosting learning hours."
+        },
+        {
+          "type": "heading",
+          "id": "blk-40",
+          "level": 2,
+          "text": "The Wake-Up Call We Needed",
+          "anchor": "sec-15"
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-41",
+          "text": "The disastrous HSC results are painful, but they are also a profound gift. They have stripped away the lies we told ourselves and exposed the structural decay before it is completely too late to fix."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-42",
+          "text": "Our youth have shown extraordinary resilience through pandemics, political upheavals, and natural crises. They deserve a state that matches their resilience with responsibility. It is time to step off the GPA-chasing treadmill, invest heavily in actual learning, and rebuild Bangladesh’s education system on a foundation of critical thinking, equity, and genuine competence."
+        },
+        {
+          "type": "paragraph",
+          "id": "blk-43",
+          "text": "If we don't, our tomorrow will be a nation rich in certificates, but bankrupt in intellect."
+        }
+      ],
+      "bodyMarkdown": "For decades, we have comforted ourselves with the illusion that a rising pass rate and an explosion of GPA-5 achievements in our public examinations meant our youth were marching toward a brighter, more competitive future. That illusion has shattered.\n\nThe publication of the 2025 Higher Secondary Certificate (HSC) and equivalent exam results sent shockwaves across Bangladesh. It wasn't just a poor showing; it was an absolute debacle—the lowest pass rate in 21 years. Over half a million young minds walked away from this crucial milestone having failed, leaving families despondent, educators scrambling, and the entire nation facing an uncomfortable truth: our education system is in a state of quiet, systemic collapse.\n\n## The Anatomy of a Debacle: 2025 by the Numbers\n\nTo understand how deep this wound runs, we have to look past the political rhetoric and examine the stark data of the latest results. The drop-off from previous years isn't just a minor statistical fluctuation—it is a vertical cliff.\n\n| Metric | 2024 / Previous Years | 2025 Results | The Reality Shift |\n| --- | --- | --- | --- |\n| National Pass Rate | ~75% - 80% (varies) | 58.83% | Lowest in 21 years; 41.17% of candidates failed. |\n| GPA-5 Achievers | ~131,376 (2024 general) | 63,219 | A reduction of 68,157 top-tier scores compared with the 2024 general-board figure. |\n| 100% Pass Institutions | 1,388 | 345 | A massive drop in high-performing colleges. |\n| Zero Pass Institutions | 65 | 202 | More than triple the number of schools where not a single student passed. |\n\n> \"This is the worst result in 21 years. It is frightening for our future. We need to discuss why this is happening.\"\n> — Sr. Shikha Laetitia Gomes, Principal of Holy Cross College\n\n## Why Did the System Fail the Class of 2025?\n\nThis catastrophic drop didn't happen in a vacuum. It is the cumulative fallout of years of policy instability, natural disasters, and structural failures that the system simply refused to adapt to.\n\n### 1. The English and ICT \"Gatekeeper\" Trap\n\nAn analysis of the failures reveals that the massive drop-off was heavily driven by disastrous performances in two core subjects: English and Information and Communication Technology (ICT).\n\nFor years, the curriculum has forced students to memorize grammar structures and outdated ICT definitions rather than teaching them how to write practically or understand technology. When examiners stopped using highly predictable questions or evaluation standards shifted slightly closer to actual merit, the fragile deck of cards collapsed. Students who could comfortably memorize a guide-book paragraph were left entirely unable to write an original sentence.\n\n### 2. The Unaddressed COVID-19 Hangover\n\nWe love to pretend that the pandemic is ancient history, but for the 18-to-20-year-olds taking the HSC today, it was the defining disruption of their educational foundation.\n\nDuring crucial early-development years, these students lost nearly two years of classroom continuity. Online classes were a luxury enjoyed by a tiny, urban elite; the rest of the country received practically no real learning. The \"learning gap\" was never repaired. Instead of implementing robust remedial learning programs, the state simply pushed these students through the system, expecting them to magically sit for standard, rigorous board exams.\n\n### 3. Absolute Chaos and Exam Disruptions\n\nThe academic life of an HSC candidate in Bangladesh over the last year has been defined by anxiety. From severe natural disasters—such as the massive monsoon floods that forced the sudden suspension of exams in Chattogram—to political instability, the environment has been anything but conducive to academic focus.\n\nStudents have had to march through knee-deep water to reach exam halls, wait out delayed schedules, and deal with intense social stress. The psychological toll of preparing under such volatile conditions is immeasurable, directly resulting in cognitive exhaustion and exam-room failures.\n\n## The Deeper, Structural Rot\n\nTo blame the HSC debacle solely on \"one bad year\" or \"tough questions\" is a cop-out. The HSC results are merely a symptom; the disease is the systematic decay of the entire Bangladeshi educational framework.\n\n### The Tyranny of Rote Learning and the \"Coaching Class\" Complex\n\nWe have created an education system that values certificates over competence, and grades over actual learning. From primary school to college, students are trained to be mimicry machines.\n\n**The Cycle:** Wake up at 6:00 AM → attend college (where little actual teaching happens) → run to private tutors → spend evenings at coaching centers → memorize guidebooks late into the night.\n\n**The Result:** The moment these \"GPA-5\" students step into a university exam hall, the illusion fades. Up to 91.5% of students fail university admission tests despite high secondary GPAs. When they enter the workforce, employers complain that university graduates cannot write a basic corporate email or structure a simple analytical report.\n\n### The Grand Urban-Rural Chasm\n\nIf you reside in a posh neighborhood in Dhaka, you have access to high-speed internet, experienced teachers, and air-conditioned coaching centers. If you are a student in rural Feni, Noakhali, or Barishal, you are likely studying in a school that suffers from daily power outages, lacks basic internet facilities, and has a severe shortage of trained subject teachers.\n\nYet, the government tests both students on the exact same exam script. The \"lowest pass rate in 21 years\" is heavily weighted by the absolute abandonment of rural schools, where pass rates in some colleges hit an absolute zero.\n\n### Severe Financial Starvation\n\nWhile UNESCO recommends that developing nations allocate 4% to 6% of their GDP to education, Bangladesh routinely allocates a meager 1.8%. Worse, due to budget cuts and bureaucratic implementation failures, the actual expenditure often drops to a humiliating 1.3%.\n\nTo make matters worse, 80% to 90% of this budget goes directly to administrative salaries. There is practically nothing left over to modernize classrooms, purchase technology, build digital infrastructure, or offer competitive salaries to attract brilliant, qualified minds into the teaching profession.\n\n## How to Save Our Future: A Plan for Radical Reform\n\nIf we do not act immediately, we will produce a generation of degree-holders who are functionally unemployed, unable to compete in an AI-driven global economy. Saving our education system requires moving past cosmetic band-aids. We need structural surgery:\n\n### 1. Ban Guidebooks and Dismantle the Coaching Industry\n\nWe must completely outlaw the commercial publication of exam-shortcut guidebooks. Textbooks must be redesigned to be interactive, comprehensive, and connected to real-life applications. Classrooms must become the primary source of education again, breaking the economic stranglehold that predatory coaching centers have on middle-class families.\n\n### 2. Shift Focus from Final Exams to Continuous Assessment\n\nRelying on a single, high-stakes 3-hour exam to determine a student’s entire life path is archaic and cruel. We must transition to a continuous assessment model. Projects, presentations, critical writing, and consistent class performance should carry equal weight, teaching students how to think rather than what to memorize.\n\n### 3. Elevate the Teacher’s Status and Training\n\nA curriculum is only as good as the person delivering it. We must depoliticize school management committees and establish an independent, permanent Education Commission. Teachers must receive rigorous, continuous training. Most importantly, teaching must be made a financially rewarding career path to attract top-tier university graduates.\n\n### 4. Realignment of the Academic Calendar\n\nOur current academic schedule is plagued by wasted \"dead time\" caused by administrative delays, overlapping exam sessions, and sudden political or climate disruptions. Restructuring the academic calendar to run on a tight, predictable schedule can reclaim up to a year of lost time for our youth, reducing national stress and boosting learning hours.\n\n## The Wake-Up Call We Needed\n\nThe disastrous HSC results are painful, but they are also a profound gift. They have stripped away the lies we told ourselves and exposed the structural decay before it is completely too late to fix.\n\nOur youth have shown extraordinary resilience through pandemics, political upheavals, and natural crises. They deserve a state that matches their resilience with responsibility. It is time to step off the GPA-chasing treadmill, invest heavily in actual learning, and rebuild Bangladesh’s education system on a foundation of critical thinking, equity, and genuine competence.\n\nIf we don't, our tomorrow will be a nation rich in certificates, but bankrupt in intellect.",
+      "bodyHeadings": [
+        {
+          "id": "sec-1",
+          "level": 2,
+          "text": "The Anatomy of a Debacle: 2025 by the Numbers",
+          "number": "01"
+        },
+        {
+          "id": "sec-2",
+          "level": 2,
+          "text": "Why Did the System Fail the Class of 2025?",
+          "number": "02"
+        },
+        {
+          "id": "sec-3",
+          "level": 3,
+          "text": "1. The English and ICT \"Gatekeeper\" Trap"
+        },
+        {
+          "id": "sec-4",
+          "level": 3,
+          "text": "2. The Unaddressed COVID-19 Hangover"
+        },
+        {
+          "id": "sec-5",
+          "level": 3,
+          "text": "3. Absolute Chaos and Exam Disruptions"
+        },
+        {
+          "id": "sec-6",
+          "level": 2,
+          "text": "The Deeper, Structural Rot",
+          "number": "03"
+        },
+        {
+          "id": "sec-7",
+          "level": 3,
+          "text": "The Tyranny of Rote Learning and the \"Coaching Class\" Complex"
+        },
+        {
+          "id": "sec-8",
+          "level": 3,
+          "text": "The Grand Urban-Rural Chasm"
+        },
+        {
+          "id": "sec-9",
+          "level": 3,
+          "text": "Severe Financial Starvation"
+        },
+        {
+          "id": "sec-10",
+          "level": 2,
+          "text": "How to Save Our Future: A Plan for Radical Reform",
+          "number": "04"
+        },
+        {
+          "id": "sec-11",
+          "level": 3,
+          "text": "1. Ban Guidebooks and Dismantle the Coaching Industry"
+        },
+        {
+          "id": "sec-12",
+          "level": 3,
+          "text": "2. Shift Focus from Final Exams to Continuous Assessment"
+        },
+        {
+          "id": "sec-13",
+          "level": 3,
+          "text": "3. Elevate the Teacher’s Status and Training"
+        },
+        {
+          "id": "sec-14",
+          "level": 3,
+          "text": "4. Realignment of the Academic Calendar"
+        },
+        {
+          "id": "sec-15",
+          "level": 2,
+          "text": "The Wake-Up Call We Needed",
+          "number": "05"
+        }
+      ],
+      "blockCount": 43,
+      "headingCount": 15,
+      "markdownSha256": "2cc85dacecee1cdc926eecb2f6a0ad1bd508f27a01d86596f93901ed23f7466e"
+    }
+  ]
+}
